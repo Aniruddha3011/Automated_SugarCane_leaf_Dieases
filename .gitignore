@@ -1,0 +1,32 @@
+# Secrets & Environments
+.env
+.env.*
+*.db
+*.sqlite3
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Flutter / Native Build Artifacts
+mobile_application/build/
+mobile_application/.dart_tool/
+mobile_application/windows/flutter/ephemeral/
+mobile_application/linux/flutter/ephemeral/
+mobile_application/macos/Flutter/ephemeral/
+mobile_application/ios/Flutter/ephemeral/
+
+# Large raw/split dataset images (checkpoints are tracked in models/)
+Sugarcane-Leaf-Disease-Classification/dataset/
+
+# IDE
+.idea/
+.vscode/
+.jetro/

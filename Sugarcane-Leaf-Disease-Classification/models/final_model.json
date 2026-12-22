@@ -1,0 +1,40 @@
+{
+  "model_name": "ResNet50",
+  "checkpoint": "resnet50_best.pth",
+  "checkpoint_path": "D:\\btech major project\\models\\checkpoints\\resnet50_best.pth",
+  "num_classes": 5,
+  "class_names": [
+    "Healthy",
+    "Mosaic",
+    "Red Rot",
+    "Rust",
+    "Yellow Disease"
+  ],
+  "selected_reason": "ResNet50 achieved higher test performance (Accuracy: 92.80%, Weighted F1: 0.9285) compared to Custom CNN (Accuracy: 87.90%, Weighted F1: 0.8742).",
+  "benchmark_comparison": [
+    {
+      "model": "Custom CNN (Baseline)",
+      "accuracy": 0.879,
+      "weighted_precision": 0.8858,
+      "weighted_recall": 0.879,
+      "weighted_f1": 0.8742,
+      "macro_precision": 0.883,
+      "macro_recall": 0.8652,
+      "macro_f1": 0.8651,
+      "checkpoint": "custom_cnn_best.pth",
+      "architecture_type": "Custom 4-Stage CNN"
+    },
+    {
+      "model": "ResNet50 (Transfer Learning)",
+      "accuracy": 0.928,
+      "weighted_precision": 0.93,
+      "weighted_recall": 0.928,
+      "weighted_f1": 0.9285,
+      "macro_precision": 0.9258,
+      "macro_recall": 0.9279,
+      "macro_f1": 0.9263,
+      "checkpoint": "resnet50_best.pth",
+      "architecture_type": "Pretrained ResNet50"
+    }
+  ]
+}

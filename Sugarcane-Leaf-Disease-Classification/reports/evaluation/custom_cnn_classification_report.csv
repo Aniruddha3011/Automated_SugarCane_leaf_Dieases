@@ -1,0 +1,6 @@
+Class,Precision,Recall,F1-Score,Support
+Healthy,0.7955,0.9722,0.875,72
+Mosaic,0.8158,0.5536,0.6596,56
+Red Rot,0.9855,0.8718,0.9252,78
+Rust,1.0,0.9552,0.9771,67
+Yellow Disease,0.8182,0.973,0.8889,74

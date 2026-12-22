@@ -1,0 +1,348 @@
+image_path,true_class,true_label,predicted_class,predicted_label,confidence,correct
+dataset\test\healthy\healthy (10).jpeg,Healthy,0,Healthy,0,0.6348,True
+dataset\test\healthy\healthy (117).jpeg,Healthy,0,Healthy,0,0.6451,True
+dataset\test\healthy\healthy (128).jpeg,Healthy,0,Healthy,0,0.6556,True
+dataset\test\healthy\healthy (135).jpeg,Healthy,0,Healthy,0,0.672,True
+dataset\test\healthy\healthy (141).jpeg,Healthy,0,Healthy,0,0.7642,True
+dataset\test\healthy\healthy (142).jpeg,Healthy,0,Healthy,0,0.7233,True
+dataset\test\healthy\healthy (146).jpeg,Healthy,0,Healthy,0,0.6727,True
+dataset\test\healthy\healthy (147).jpeg,Healthy,0,Healthy,0,0.6656,True
+dataset\test\healthy\healthy (148).jpeg,Healthy,0,Healthy,0,0.6683,True
+dataset\test\healthy\healthy (154).jpeg,Healthy,0,Healthy,0,0.7166,True
+dataset\test\healthy\healthy (155).jpeg,Healthy,0,Healthy,0,0.71,True
+dataset\test\healthy\healthy (157).jpeg,Healthy,0,Healthy,0,0.6844,True
+dataset\test\healthy\healthy (178).jpeg,Healthy,0,Healthy,0,0.6089,True
+dataset\test\healthy\healthy (179).jpeg,Healthy,0,Healthy,0,0.7193,True
+dataset\test\healthy\healthy (19).jpeg,Healthy,0,Healthy,0,0.6319,True
+dataset\test\healthy\healthy (192).jpeg,Healthy,0,Healthy,0,0.7391,True
+dataset\test\healthy\healthy (236).jpeg,Healthy,0,Healthy,0,0.5533,True
+dataset\test\healthy\healthy (237).jpeg,Healthy,0,Healthy,0,0.5205,True
+dataset\test\healthy\healthy (251).jpeg,Healthy,0,Healthy,0,0.7145,True
+dataset\test\healthy\healthy (258).jpeg,Healthy,0,Healthy,0,0.6747,True
+dataset\test\healthy\healthy (263).jpeg,Healthy,0,Healthy,0,0.7565,True
+dataset\test\healthy\healthy (27).jpeg,Healthy,0,Healthy,0,0.7125,True
+dataset\test\healthy\healthy (274).jpeg,Healthy,0,Healthy,0,0.7216,True
+dataset\test\healthy\healthy (286).jpeg,Healthy,0,Healthy,0,0.7725,True
+dataset\test\healthy\healthy (299).jpeg,Healthy,0,Healthy,0,0.5777,True
+dataset\test\healthy\healthy (303).jpeg,Healthy,0,Healthy,0,0.6753,True
+dataset\test\healthy\healthy (308).jpeg,Healthy,0,Healthy,0,0.7144,True
+dataset\test\healthy\healthy (309).jpeg,Healthy,0,Healthy,0,0.6535,True
+dataset\test\healthy\healthy (310).jpeg,Healthy,0,Healthy,0,0.7889,True
+dataset\test\healthy\healthy (312).jpeg,Healthy,0,Healthy,0,0.6885,True
+dataset\test\healthy\healthy (321).jpeg,Healthy,0,Healthy,0,0.7774,True
+dataset\test\healthy\healthy (335).jpeg,Healthy,0,Healthy,0,0.5111,True
+dataset\test\healthy\healthy (337).jpeg,Healthy,0,Healthy,0,0.6069,True
+dataset\test\healthy\healthy (344).jpeg,Healthy,0,Healthy,0,0.7237,True
+dataset\test\healthy\healthy (345).jpeg,Healthy,0,Healthy,0,0.6748,True
+dataset\test\healthy\healthy (347).jpeg,Healthy,0,Healthy,0,0.603,True
+dataset\test\healthy\healthy (352).jpeg,Healthy,0,Healthy,0,0.728,True
+dataset\test\healthy\healthy (355).jpeg,Healthy,0,Healthy,0,0.5042,True
+dataset\test\healthy\healthy (360).jpeg,Healthy,0,Yellow Disease,4,0.5873,False
+dataset\test\healthy\healthy (367).jpeg,Healthy,0,Healthy,0,0.7123,True
+dataset\test\healthy\healthy (372).jpeg,Healthy,0,Healthy,0,0.7306,True
+dataset\test\healthy\healthy (378).jpeg,Healthy,0,Healthy,0,0.5182,True
+dataset\test\healthy\healthy (381).jpeg,Healthy,0,Healthy,0,0.6162,True
+dataset\test\healthy\healthy (384).jpeg,Healthy,0,Healthy,0,0.7532,True
+dataset\test\healthy\healthy (391).jpeg,Healthy,0,Healthy,0,0.7005,True
+dataset\test\healthy\healthy (401).jpeg,Healthy,0,Healthy,0,0.5442,True
+dataset\test\healthy\healthy (411).jpeg,Healthy,0,Healthy,0,0.5658,True
+dataset\test\healthy\healthy (420).jpeg,Healthy,0,Healthy,0,0.6878,True
+dataset\test\healthy\healthy (430).jpeg,Healthy,0,Healthy,0,0.6841,True
+dataset\test\healthy\healthy (432).jpeg,Healthy,0,Healthy,0,0.5163,True
+dataset\test\healthy\healthy (437).jpeg,Healthy,0,Healthy,0,0.6965,True
+dataset\test\healthy\healthy (438).jpeg,Healthy,0,Healthy,0,0.7284,True
+dataset\test\healthy\healthy (450).jpeg,Healthy,0,Healthy,0,0.662,True
+dataset\test\healthy\healthy (457).jpeg,Healthy,0,Healthy,0,0.6182,True
+dataset\test\healthy\healthy (463).jpeg,Healthy,0,Healthy,0,0.651,True
+dataset\test\healthy\healthy (477).jpeg,Healthy,0,Healthy,0,0.6894,True
+dataset\test\healthy\healthy (478).jpeg,Healthy,0,Healthy,0,0.6757,True
+dataset\test\healthy\healthy (48).jpeg,Healthy,0,Healthy,0,0.5733,True
+dataset\test\healthy\healthy (500).jpeg,Healthy,0,Mosaic,1,0.3823,False
+dataset\test\healthy\healthy (505).jpeg,Healthy,0,Healthy,0,0.7234,True
+dataset\test\healthy\healthy (54).jpeg,Healthy,0,Healthy,0,0.6422,True
+dataset\test\healthy\healthy (64).jpeg,Healthy,0,Healthy,0,0.5352,True
+dataset\test\healthy\healthy (7).jpeg,Healthy,0,Healthy,0,0.6403,True
+dataset\test\healthy\healthy (76).jpeg,Healthy,0,Healthy,0,0.6605,True
+dataset\test\healthy\healthy (79).jpeg,Healthy,0,Healthy,0,0.6146,True
+dataset\test\healthy\healthy (82).jpeg,Healthy,0,Healthy,0,0.5153,True
+dataset\test\healthy\healthy (84).jpeg,Healthy,0,Healthy,0,0.6762,True
+dataset\test\healthy\healthy (9).jpeg,Healthy,0,Healthy,0,0.5706,True
+dataset\test\healthy\healthy (92).jpeg,Healthy,0,Healthy,0,0.5826,True
+dataset\test\healthy\healthy (96).jpeg,Healthy,0,Healthy,0,0.6743,True
+dataset\test\healthy\healthy (98).jpeg,Healthy,0,Healthy,0,0.6585,True
+dataset\test\healthy\healthy (99).jpeg,Healthy,0,Healthy,0,0.5291,True
+dataset\test\mosaic\mosaic (109).jpeg,Mosaic,1,Mosaic,1,0.7154,True
+dataset\test\mosaic\mosaic (11).jpeg,Mosaic,1,Mosaic,1,0.8585,True
+dataset\test\mosaic\mosaic (115).jpeg,Mosaic,1,Healthy,0,0.5541,False
+dataset\test\mosaic\mosaic (130).jpeg,Mosaic,1,Healthy,0,0.3662,False
+dataset\test\mosaic\mosaic (131).jpeg,Mosaic,1,Healthy,0,0.5375,False
+dataset\test\mosaic\mosaic (133).jpeg,Mosaic,1,Healthy,0,0.5777,False
+dataset\test\mosaic\mosaic (146).jpeg,Mosaic,1,Mosaic,1,0.4912,True
+dataset\test\mosaic\mosaic (154).jpeg,Mosaic,1,Healthy,0,0.6198,False
+dataset\test\mosaic\mosaic (166).jpeg,Mosaic,1,Yellow Disease,4,0.7414,False
+dataset\test\mosaic\mosaic (167).jpeg,Mosaic,1,Mosaic,1,0.4921,True
+dataset\test\mosaic\mosaic (183).jpeg,Mosaic,1,Healthy,0,0.6354,False
+dataset\test\mosaic\mosaic (185).jpeg,Mosaic,1,Mosaic,1,0.4053,True
+dataset\test\mosaic\mosaic (188).jpeg,Mosaic,1,Yellow Disease,4,0.4438,False
+dataset\test\mosaic\mosaic (189).jpeg,Mosaic,1,Healthy,0,0.4761,False
+dataset\test\mosaic\mosaic (197).jpeg,Mosaic,1,Healthy,0,0.6315,False
+dataset\test\mosaic\mosaic (200).jpeg,Mosaic,1,Healthy,0,0.5999,False
+dataset\test\mosaic\mosaic (228).jpeg,Mosaic,1,Mosaic,1,0.5044,True
+dataset\test\mosaic\mosaic (234).jpeg,Mosaic,1,Healthy,0,0.5623,False
+dataset\test\mosaic\mosaic (248).jpeg,Mosaic,1,Yellow Disease,4,0.4564,False
+dataset\test\mosaic\mosaic (262).jpeg,Mosaic,1,Mosaic,1,0.4717,True
+dataset\test\mosaic\mosaic (263).jpeg,Mosaic,1,Yellow Disease,4,0.4678,False
+dataset\test\mosaic\mosaic (269).jpeg,Mosaic,1,Healthy,0,0.5713,False
+dataset\test\mosaic\mosaic (272).jpeg,Mosaic,1,Yellow Disease,4,0.3901,False
+dataset\test\mosaic\mosaic (274).jpeg,Mosaic,1,Mosaic,1,0.6115,True
+dataset\test\mosaic\mosaic (278).jpeg,Mosaic,1,Mosaic,1,0.7339,True
+dataset\test\mosaic\mosaic (285).jpeg,Mosaic,1,Mosaic,1,0.5846,True
+dataset\test\mosaic\mosaic (297).jpeg,Mosaic,1,Mosaic,1,0.5868,True
+dataset\test\mosaic\mosaic (300).jpeg,Mosaic,1,Mosaic,1,0.501,True
+dataset\test\mosaic\mosaic (301).jpeg,Mosaic,1,Mosaic,1,0.968,True
+dataset\test\mosaic\mosaic (305).jpeg,Mosaic,1,Healthy,0,0.6632,False
+dataset\test\mosaic\mosaic (310).jpeg,Mosaic,1,Mosaic,1,0.6167,True
+dataset\test\mosaic\mosaic (315).jpeg,Mosaic,1,Mosaic,1,0.6041,True
+dataset\test\mosaic\mosaic (319).jpeg,Mosaic,1,Healthy,0,0.4175,False
+dataset\test\mosaic\mosaic (323).jpeg,Mosaic,1,Mosaic,1,0.7633,True
+dataset\test\mosaic\mosaic (329).jpeg,Mosaic,1,Mosaic,1,0.5334,True
+dataset\test\mosaic\mosaic (347).jpeg,Mosaic,1,Mosaic,1,0.6398,True
+dataset\test\mosaic\mosaic (350).jpeg,Mosaic,1,Healthy,0,0.4375,False
+dataset\test\mosaic\mosaic (353).jpeg,Mosaic,1,Mosaic,1,0.7772,True
+dataset\test\mosaic\mosaic (393).jpeg,Mosaic,1,Yellow Disease,4,0.663,False
+dataset\test\mosaic\mosaic (394).jpeg,Mosaic,1,Mosaic,1,0.539,True
+dataset\test\mosaic\mosaic (40).jpeg,Mosaic,1,Healthy,0,0.4843,False
+dataset\test\mosaic\mosaic (400).jpeg,Mosaic,1,Mosaic,1,0.4825,True
+dataset\test\mosaic\mosaic (438).jpeg,Mosaic,1,Mosaic,1,0.7289,True
+dataset\test\mosaic\mosaic (439).jpeg,Mosaic,1,Mosaic,1,0.9702,True
+dataset\test\mosaic\mosaic (441).jpeg,Mosaic,1,Mosaic,1,0.7618,True
+dataset\test\mosaic\mosaic (454).jpeg,Mosaic,1,Mosaic,1,0.7218,True
+dataset\test\mosaic\mosaic (456).jpeg,Mosaic,1,Healthy,0,0.5599,False
+dataset\test\mosaic\mosaic (461).jpeg,Mosaic,1,Mosaic,1,0.7392,True
+dataset\test\mosaic\mosaic (61).jpeg,Mosaic,1,Yellow Disease,4,0.5827,False
+dataset\test\mosaic\mosaic (65).jpeg,Mosaic,1,Mosaic,1,0.5025,True
+dataset\test\mosaic\mosaic (68).jpeg,Mosaic,1,Healthy,0,0.6193,False
+dataset\test\mosaic\mosaic (78).jpeg,Mosaic,1,Mosaic,1,0.8466,True
+dataset\test\mosaic\mosaic (80).jpeg,Mosaic,1,Mosaic,1,0.8071,True
+dataset\test\mosaic\mosaic (84).jpeg,Mosaic,1,Mosaic,1,0.7041,True
+dataset\test\mosaic\mosaic (87).jpeg,Mosaic,1,Healthy,0,0.5823,False
+dataset\test\mosaic\mosaic (93).jpeg,Mosaic,1,Mosaic,1,0.6003,True
+dataset\test\red_rot\redrot (1).jpeg,Red Rot,2,Red Rot,2,0.9861,True
+dataset\test\red_rot\redrot (100).jpeg,Red Rot,2,Red Rot,2,0.9827,True
+dataset\test\red_rot\redrot (103).jpeg,Red Rot,2,Red Rot,2,0.8721,True
+dataset\test\red_rot\redrot (11).jpeg,Red Rot,2,Yellow Disease,4,0.5821,False
+dataset\test\red_rot\redrot (116).jpeg,Red Rot,2,Red Rot,2,0.9988,True
+dataset\test\red_rot\redrot (120).jpeg,Red Rot,2,Red Rot,2,0.9744,True
+dataset\test\red_rot\redrot (121).jpeg,Red Rot,2,Red Rot,2,0.8061,True
+dataset\test\red_rot\redrot (123).jpeg,Red Rot,2,Red Rot,2,0.9714,True
+dataset\test\red_rot\redrot (130).jpeg,Red Rot,2,Red Rot,2,0.5915,True
+dataset\test\red_rot\redrot (141).jpeg,Red Rot,2,Red Rot,2,0.5144,True
+dataset\test\red_rot\redrot (149).jpeg,Red Rot,2,Red Rot,2,0.9628,True
+dataset\test\red_rot\redrot (154).jpeg,Red Rot,2,Red Rot,2,0.8819,True
+dataset\test\red_rot\redrot (16).jpeg,Red Rot,2,Red Rot,2,0.9984,True
+dataset\test\red_rot\redrot (164).jpeg,Red Rot,2,Mosaic,1,0.5925,False
+dataset\test\red_rot\redrot (19).jpeg,Red Rot,2,Red Rot,2,0.9915,True
+dataset\test\red_rot\redrot (199).jpeg,Red Rot,2,Mosaic,1,0.5925,False
+dataset\test\red_rot\redrot (204).jpeg,Red Rot,2,Red Rot,2,0.8755,True
+dataset\test\red_rot\redrot (207).jpeg,Red Rot,2,Red Rot,2,0.5407,True
+dataset\test\red_rot\redrot (211).jpeg,Red Rot,2,Red Rot,2,0.9971,True
+dataset\test\red_rot\redrot (218).jpeg,Red Rot,2,Red Rot,2,0.9943,True
+dataset\test\red_rot\redrot (229).jpeg,Red Rot,2,Red Rot,2,0.9721,True
+dataset\test\red_rot\redrot (23).jpeg,Red Rot,2,Red Rot,2,0.6458,True
+dataset\test\red_rot\redrot (233).jpeg,Red Rot,2,Red Rot,2,0.9215,True
+dataset\test\red_rot\redrot (237).jpeg,Red Rot,2,Yellow Disease,4,0.8946,False
+dataset\test\red_rot\redrot (271).jpeg,Red Rot,2,Yellow Disease,4,0.3956,False
+dataset\test\red_rot\redrot (273).jpeg,Red Rot,2,Red Rot,2,0.9902,True
+dataset\test\red_rot\redrot (281).jpeg,Red Rot,2,Red Rot,2,0.5896,True
+dataset\test\red_rot\redrot (285).jpeg,Red Rot,2,Yellow Disease,4,0.5085,False
+dataset\test\red_rot\redrot (29).jpeg,Red Rot,2,Red Rot,2,0.9958,True
+dataset\test\red_rot\redrot (293).jpeg,Red Rot,2,Red Rot,2,0.9997,True
+dataset\test\red_rot\redrot (297).jpeg,Red Rot,2,Red Rot,2,0.9779,True
+dataset\test\red_rot\redrot (300).jpeg,Red Rot,2,Red Rot,2,0.7867,True
+dataset\test\red_rot\redrot (303).jpeg,Red Rot,2,Red Rot,2,0.9748,True
+dataset\test\red_rot\redrot (304).jpeg,Red Rot,2,Red Rot,2,0.9677,True
+dataset\test\red_rot\redrot (306).jpeg,Red Rot,2,Red Rot,2,0.5,True
+dataset\test\red_rot\redrot (313).jpeg,Red Rot,2,Red Rot,2,0.9837,True
+dataset\test\red_rot\redrot (317).jpeg,Red Rot,2,Red Rot,2,0.5133,True
+dataset\test\red_rot\redrot (320).jpeg,Red Rot,2,Yellow Disease,4,0.7853,False
+dataset\test\red_rot\redrot (322).jpeg,Red Rot,2,Red Rot,2,0.998,True
+dataset\test\red_rot\redrot (326).jpeg,Red Rot,2,Red Rot,2,0.9974,True
+dataset\test\red_rot\redrot (33).jpeg,Red Rot,2,Red Rot,2,0.9973,True
+dataset\test\red_rot\redrot (336).jpeg,Red Rot,2,Red Rot,2,0.9954,True
+dataset\test\red_rot\redrot (345).jpeg,Red Rot,2,Red Rot,2,0.9939,True
+dataset\test\red_rot\redrot (346).jpeg,Red Rot,2,Red Rot,2,0.8583,True
+dataset\test\red_rot\redrot (359).jpeg,Red Rot,2,Red Rot,2,0.4655,True
+dataset\test\red_rot\redrot (363).jpeg,Red Rot,2,Red Rot,2,0.8435,True
+dataset\test\red_rot\redrot (369).jpeg,Red Rot,2,Red Rot,2,0.9361,True
+dataset\test\red_rot\redrot (37).jpeg,Red Rot,2,Red Rot,2,0.9848,True
+dataset\test\red_rot\redrot (38).jpeg,Red Rot,2,Red Rot,2,0.9994,True
+dataset\test\red_rot\redrot (382).jpeg,Red Rot,2,Red Rot,2,0.9962,True
+dataset\test\red_rot\redrot (385).jpeg,Red Rot,2,Red Rot,2,0.9217,True
+dataset\test\red_rot\redrot (387).jpeg,Red Rot,2,Red Rot,2,0.8788,True
+dataset\test\red_rot\redrot (390).jpeg,Red Rot,2,Yellow Disease,4,0.8511,False
+dataset\test\red_rot\redrot (392).jpeg,Red Rot,2,Red Rot,2,0.9409,True
+dataset\test\red_rot\redrot (40).jpeg,Red Rot,2,Red Rot,2,0.7112,True
+dataset\test\red_rot\redrot (401).jpeg,Red Rot,2,Red Rot,2,0.9913,True
+dataset\test\red_rot\redrot (413).jpeg,Red Rot,2,Red Rot,2,0.987,True
+dataset\test\red_rot\redrot (418).jpeg,Red Rot,2,Red Rot,2,0.9866,True
+dataset\test\red_rot\redrot (438).jpeg,Red Rot,2,Red Rot,2,0.9348,True
+dataset\test\red_rot\redrot (48).jpeg,Red Rot,2,Red Rot,2,0.9168,True
+dataset\test\red_rot\redrot (480).jpeg,Red Rot,2,Red Rot,2,0.974,True
+dataset\test\red_rot\redrot (490).jpeg,Red Rot,2,Yellow Disease,4,0.8919,False
+dataset\test\red_rot\redrot (496).jpeg,Red Rot,2,Red Rot,2,0.6556,True
+dataset\test\red_rot\redrot (50).jpeg,Red Rot,2,Red Rot,2,0.8488,True
+dataset\test\red_rot\redrot (500).jpeg,Red Rot,2,Red Rot,2,0.9872,True
+dataset\test\red_rot\redrot (518).jpeg,Red Rot,2,Red Rot,2,0.9939,True
+dataset\test\red_rot\redrot (55).jpeg,Red Rot,2,Red Rot,2,0.9917,True
+dataset\test\red_rot\redrot (59).jpeg,Red Rot,2,Red Rot,2,0.992,True
+dataset\test\red_rot\redrot (6).jpeg,Red Rot,2,Red Rot,2,0.9962,True
+dataset\test\red_rot\redrot (60).jpeg,Red Rot,2,Red Rot,2,0.9822,True
+dataset\test\red_rot\redrot (64).jpeg,Red Rot,2,Yellow Disease,4,0.5033,False
+dataset\test\red_rot\redrot (66).jpeg,Red Rot,2,Red Rot,2,0.9459,True
+dataset\test\red_rot\redrot (71).jpeg,Red Rot,2,Red Rot,2,0.9936,True
+dataset\test\red_rot\redrot (78).jpeg,Red Rot,2,Red Rot,2,0.9977,True
+dataset\test\red_rot\redrot (84).jpeg,Red Rot,2,Red Rot,2,0.9993,True
+dataset\test\red_rot\redrot (88).jpeg,Red Rot,2,Red Rot,2,0.9476,True
+dataset\test\red_rot\redrot (94).jpeg,Red Rot,2,Red Rot,2,0.9958,True
+dataset\test\red_rot\redrot (98).jpeg,Red Rot,2,Red Rot,2,0.7971,True
+dataset\test\rust\rust (101).jpeg,Rust,3,Rust,3,0.5567,True
+dataset\test\rust\rust (109).jpeg,Rust,3,Rust,3,0.9083,True
+dataset\test\rust\rust (111).jpeg,Rust,3,Rust,3,0.9348,True
+dataset\test\rust\rust (113).jpeg,Rust,3,Rust,3,0.7816,True
+dataset\test\rust\rust (124).jpeg,Rust,3,Rust,3,0.4711,True
+dataset\test\rust\rust (130).jpeg,Rust,3,Rust,3,0.89,True
+dataset\test\rust\rust (133).jpeg,Rust,3,Rust,3,0.686,True
+dataset\test\rust\rust (136).jpeg,Rust,3,Rust,3,0.9881,True
+dataset\test\rust\rust (138).jpeg,Rust,3,Rust,3,0.8361,True
+dataset\test\rust\rust (154).jpeg,Rust,3,Rust,3,0.9659,True
+dataset\test\rust\rust (157).jpeg,Rust,3,Rust,3,0.9571,True
+dataset\test\rust\rust (161).jpeg,Rust,3,Rust,3,0.9911,True
+dataset\test\rust\rust (189).jpeg,Rust,3,Rust,3,0.9993,True
+dataset\test\rust\rust (191).jpeg,Rust,3,Rust,3,0.9787,True
+dataset\test\rust\rust (192).jpeg,Rust,3,Rust,3,0.9999,True
+dataset\test\rust\rust (193).jpeg,Rust,3,Rust,3,0.6893,True
+dataset\test\rust\rust (198).jpeg,Rust,3,Rust,3,0.5045,True
+dataset\test\rust\rust (201).jpeg,Rust,3,Rust,3,0.8002,True
+dataset\test\rust\rust (205).jpeg,Rust,3,Rust,3,0.8838,True
+dataset\test\rust\rust (217).jpeg,Rust,3,Rust,3,1.0,True
+dataset\test\rust\rust (229).jpeg,Rust,3,Rust,3,0.9997,True
+dataset\test\rust\rust (233).jpeg,Rust,3,Rust,3,0.9998,True
+dataset\test\rust\rust (237).jpeg,Rust,3,Rust,3,1.0,True
+dataset\test\rust\rust (248).jpeg,Rust,3,Rust,3,0.9956,True
+dataset\test\rust\rust (256).jpeg,Rust,3,Mosaic,1,0.5547,False
+dataset\test\rust\rust (261).jpeg,Rust,3,Rust,3,0.9765,True
+dataset\test\rust\rust (271).jpeg,Rust,3,Rust,3,0.9755,True
+dataset\test\rust\rust (277).jpeg,Rust,3,Rust,3,0.9998,True
+dataset\test\rust\rust (281).jpeg,Rust,3,Rust,3,0.9919,True
+dataset\test\rust\rust (282).jpeg,Rust,3,Rust,3,0.9988,True
+dataset\test\rust\rust (283).jpeg,Rust,3,Rust,3,0.9982,True
+dataset\test\rust\rust (284).jpeg,Rust,3,Rust,3,0.9976,True
+dataset\test\rust\rust (292).jpeg,Rust,3,Rust,3,0.9885,True
+dataset\test\rust\rust (298).jpeg,Rust,3,Rust,3,0.9998,True
+dataset\test\rust\rust (303).jpeg,Rust,3,Rust,3,0.9992,True
+dataset\test\rust\rust (307).jpeg,Rust,3,Rust,3,0.8407,True
+dataset\test\rust\rust (309).jpeg,Rust,3,Rust,3,0.9322,True
+dataset\test\rust\rust (337).jpeg,Rust,3,Rust,3,0.9992,True
+dataset\test\rust\rust (369).jpeg,Rust,3,Rust,3,0.9978,True
+dataset\test\rust\rust (395).jpeg,Rust,3,Mosaic,1,0.6373,False
+dataset\test\rust\rust (4).jpeg,Rust,3,Rust,3,0.7653,True
+dataset\test\rust\rust (407).jpeg,Rust,3,Rust,3,0.9961,True
+dataset\test\rust\rust (415).jpeg,Rust,3,Rust,3,0.9999,True
+dataset\test\rust\rust (422).jpeg,Rust,3,Rust,3,0.9996,True
+dataset\test\rust\rust (43).jpeg,Rust,3,Rust,3,0.9998,True
+dataset\test\rust\rust (430).jpeg,Rust,3,Rust,3,0.8548,True
+dataset\test\rust\rust (432).jpeg,Rust,3,Rust,3,0.904,True
+dataset\test\rust\rust (435).jpeg,Rust,3,Rust,3,0.9989,True
+dataset\test\rust\rust (438).jpeg,Rust,3,Rust,3,0.9615,True
+dataset\test\rust\rust (448).jpeg,Rust,3,Rust,3,0.9973,True
+dataset\test\rust\rust (449).jpeg,Rust,3,Rust,3,0.9877,True
+dataset\test\rust\rust (453).jpeg,Rust,3,Rust,3,0.9988,True
+dataset\test\rust\rust (455).jpeg,Rust,3,Rust,3,0.9994,True
+dataset\test\rust\rust (467).jpeg,Rust,3,Rust,3,0.9958,True
+dataset\test\rust\rust (470).jpeg,Rust,3,Rust,3,0.9851,True
+dataset\test\rust\rust (478).jpeg,Rust,3,Rust,3,0.9748,True
+dataset\test\rust\rust (487).jpeg,Rust,3,Red Rot,2,0.6467,False
+dataset\test\rust\rust (494).jpeg,Rust,3,Rust,3,0.9904,True
+dataset\test\rust\rust (498).jpeg,Rust,3,Rust,3,0.9981,True
+dataset\test\rust\rust (5).jpeg,Rust,3,Rust,3,0.9632,True
+dataset\test\rust\rust (501).jpeg,Rust,3,Rust,3,0.9554,True
+dataset\test\rust\rust (507).jpeg,Rust,3,Rust,3,0.9995,True
+dataset\test\rust\rust (511).jpeg,Rust,3,Rust,3,0.9928,True
+dataset\test\rust\rust (56).jpeg,Rust,3,Rust,3,0.9115,True
+dataset\test\rust\rust (6).jpeg,Rust,3,Rust,3,0.7789,True
+dataset\test\rust\rust (68).jpeg,Rust,3,Rust,3,0.9994,True
+dataset\test\rust\rust (9).jpeg,Rust,3,Rust,3,0.9041,True
+dataset\test\yellow\yellow (10).jpeg,Yellow Disease,4,Yellow Disease,4,0.7721,True
+dataset\test\yellow\yellow (104).jpeg,Yellow Disease,4,Yellow Disease,4,0.8679,True
+dataset\test\yellow\yellow (110).jpeg,Yellow Disease,4,Yellow Disease,4,0.92,True
+dataset\test\yellow\yellow (118).jpeg,Yellow Disease,4,Yellow Disease,4,0.6646,True
+dataset\test\yellow\yellow (131).jpeg,Yellow Disease,4,Yellow Disease,4,0.8076,True
+dataset\test\yellow\yellow (134).jpeg,Yellow Disease,4,Yellow Disease,4,0.999,True
+dataset\test\yellow\yellow (135).jpeg,Yellow Disease,4,Yellow Disease,4,0.9119,True
+dataset\test\yellow\yellow (151).jpeg,Yellow Disease,4,Yellow Disease,4,0.411,True
+dataset\test\yellow\yellow (158).jpeg,Yellow Disease,4,Yellow Disease,4,0.428,True
+dataset\test\yellow\yellow (171).jpeg,Yellow Disease,4,Yellow Disease,4,0.7872,True
+dataset\test\yellow\yellow (177).jpeg,Yellow Disease,4,Yellow Disease,4,0.9985,True
+dataset\test\yellow\yellow (207).jpeg,Yellow Disease,4,Yellow Disease,4,0.7603,True
+dataset\test\yellow\yellow (21).jpeg,Yellow Disease,4,Yellow Disease,4,0.9968,True
+dataset\test\yellow\yellow (214).jpeg,Yellow Disease,4,Yellow Disease,4,0.9108,True
+dataset\test\yellow\yellow (230).jpeg,Yellow Disease,4,Yellow Disease,4,0.8853,True
+dataset\test\yellow\yellow (234).jpeg,Yellow Disease,4,Yellow Disease,4,0.8907,True
+dataset\test\yellow\yellow (235).jpeg,Yellow Disease,4,Yellow Disease,4,0.8748,True
+dataset\test\yellow\yellow (237).jpeg,Yellow Disease,4,Yellow Disease,4,0.8189,True
+dataset\test\yellow\yellow (240).jpeg,Yellow Disease,4,Mosaic,1,0.6751,False
+dataset\test\yellow\yellow (245).jpeg,Yellow Disease,4,Yellow Disease,4,0.8784,True
+dataset\test\yellow\yellow (246).jpeg,Yellow Disease,4,Yellow Disease,4,0.6283,True
+dataset\test\yellow\yellow (247).jpeg,Yellow Disease,4,Mosaic,1,0.3926,False
+dataset\test\yellow\yellow (258).jpeg,Yellow Disease,4,Yellow Disease,4,0.8785,True
+dataset\test\yellow\yellow (262).jpeg,Yellow Disease,4,Yellow Disease,4,0.8514,True
+dataset\test\yellow\yellow (27).jpeg,Yellow Disease,4,Yellow Disease,4,0.9325,True
+dataset\test\yellow\yellow (271).jpeg,Yellow Disease,4,Yellow Disease,4,0.8369,True
+dataset\test\yellow\yellow (277).jpeg,Yellow Disease,4,Yellow Disease,4,0.7906,True
+dataset\test\yellow\yellow (286).jpeg,Yellow Disease,4,Yellow Disease,4,0.8407,True
+dataset\test\yellow\yellow (289).jpeg,Yellow Disease,4,Yellow Disease,4,0.9323,True
+dataset\test\yellow\yellow (292).jpeg,Yellow Disease,4,Yellow Disease,4,0.6902,True
+dataset\test\yellow\yellow (300).jpeg,Yellow Disease,4,Yellow Disease,4,0.9873,True
+dataset\test\yellow\yellow (304).jpeg,Yellow Disease,4,Yellow Disease,4,0.9169,True
+dataset\test\yellow\yellow (307).jpeg,Yellow Disease,4,Yellow Disease,4,0.7061,True
+dataset\test\yellow\yellow (316).jpeg,Yellow Disease,4,Yellow Disease,4,0.9501,True
+dataset\test\yellow\yellow (327).jpeg,Yellow Disease,4,Yellow Disease,4,0.9586,True
+dataset\test\yellow\yellow (328).jpeg,Yellow Disease,4,Yellow Disease,4,0.9702,True
+dataset\test\yellow\yellow (343).jpeg,Yellow Disease,4,Yellow Disease,4,0.9967,True
+dataset\test\yellow\yellow (362).jpeg,Yellow Disease,4,Yellow Disease,4,0.9577,True
+dataset\test\yellow\yellow (369).jpeg,Yellow Disease,4,Yellow Disease,4,0.9094,True
+dataset\test\yellow\yellow (373).jpeg,Yellow Disease,4,Yellow Disease,4,0.9574,True
+dataset\test\yellow\yellow (38).jpeg,Yellow Disease,4,Yellow Disease,4,0.9736,True
+dataset\test\yellow\yellow (381).jpeg,Yellow Disease,4,Yellow Disease,4,0.9236,True
+dataset\test\yellow\yellow (384).jpeg,Yellow Disease,4,Yellow Disease,4,0.9309,True
+dataset\test\yellow\yellow (386).jpeg,Yellow Disease,4,Yellow Disease,4,0.9411,True
+dataset\test\yellow\yellow (389).jpeg,Yellow Disease,4,Yellow Disease,4,0.461,True
+dataset\test\yellow\yellow (399).jpeg,Yellow Disease,4,Yellow Disease,4,0.9729,True
+dataset\test\yellow\yellow (401).jpeg,Yellow Disease,4,Yellow Disease,4,0.9902,True
+dataset\test\yellow\yellow (404).jpeg,Yellow Disease,4,Yellow Disease,4,0.9918,True
+dataset\test\yellow\yellow (418).jpeg,Yellow Disease,4,Yellow Disease,4,0.7532,True
+dataset\test\yellow\yellow (42).jpeg,Yellow Disease,4,Yellow Disease,4,0.8791,True
+dataset\test\yellow\yellow (421).jpeg,Yellow Disease,4,Yellow Disease,4,0.9661,True
+dataset\test\yellow\yellow (423).jpeg,Yellow Disease,4,Yellow Disease,4,0.651,True
+dataset\test\yellow\yellow (426).jpeg,Yellow Disease,4,Yellow Disease,4,0.9686,True
+dataset\test\yellow\yellow (427).jpeg,Yellow Disease,4,Yellow Disease,4,0.6965,True
+dataset\test\yellow\yellow (428).jpeg,Yellow Disease,4,Yellow Disease,4,0.883,True
+dataset\test\yellow\yellow (429).jpeg,Yellow Disease,4,Yellow Disease,4,0.9391,True
+dataset\test\yellow\yellow (436).jpeg,Yellow Disease,4,Yellow Disease,4,0.9357,True
+dataset\test\yellow\yellow (440).jpeg,Yellow Disease,4,Yellow Disease,4,0.867,True
+dataset\test\yellow\yellow (448).jpeg,Yellow Disease,4,Yellow Disease,4,0.708,True
+dataset\test\yellow\yellow (451).jpeg,Yellow Disease,4,Yellow Disease,4,0.9925,True
+dataset\test\yellow\yellow (456).jpeg,Yellow Disease,4,Yellow Disease,4,0.9947,True
+dataset\test\yellow\yellow (460).jpeg,Yellow Disease,4,Yellow Disease,4,0.8069,True
+dataset\test\yellow\yellow (469).jpeg,Yellow Disease,4,Yellow Disease,4,0.8617,True
+dataset\test\yellow\yellow (474).jpeg,Yellow Disease,4,Yellow Disease,4,0.9106,True
+dataset\test\yellow\yellow (478).jpeg,Yellow Disease,4,Yellow Disease,4,0.9955,True
+dataset\test\yellow\yellow (480).jpeg,Yellow Disease,4,Yellow Disease,4,0.9939,True
+dataset\test\yellow\yellow (493).jpeg,Yellow Disease,4,Yellow Disease,4,0.8049,True
+dataset\test\yellow\yellow (497).jpeg,Yellow Disease,4,Yellow Disease,4,0.9099,True
+dataset\test\yellow\yellow (50).jpeg,Yellow Disease,4,Yellow Disease,4,0.8796,True
+dataset\test\yellow\yellow (500).jpeg,Yellow Disease,4,Yellow Disease,4,0.9403,True
+dataset\test\yellow\yellow (53).jpeg,Yellow Disease,4,Yellow Disease,4,0.9578,True
+dataset\test\yellow\yellow (57).jpeg,Yellow Disease,4,Yellow Disease,4,0.9731,True
+dataset\test\yellow\yellow (87).jpeg,Yellow Disease,4,Yellow Disease,4,0.6447,True
+dataset\test\yellow\yellow (89).jpeg,Yellow Disease,4,Yellow Disease,4,0.9635,True

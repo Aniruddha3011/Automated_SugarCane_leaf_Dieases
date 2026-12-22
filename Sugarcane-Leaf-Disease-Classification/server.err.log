@@ -1,0 +1,9 @@
+[2026-12-22 16:16:35] [INFO] [APIDatabase] PostgreSQL connection established successfully.
+INFO:     Started server process [22452]
+INFO:     Waiting for application startup.
+[2026-12-22 16:16:46] [INFO] [API] Initializing and pre-warming ML model...
+[2026-12-22 16:16:46] [INFO] [Predictor] Loading ResNet50 from checkpoint: C:\Users\aniruddha\OneDrive\Desktop\Automated_Sugarcane_deseas\Sugarcane-Leaf-Disease-Classification\models\checkpoints\resnet50_best.pth
+[2026-12-22 16:16:47] [INFO] [Predictor] Model ResNet50 successfully loaded on cpu for inference.
+[2026-12-22 16:16:47] [INFO] [API] ML Model pre-warmed: ResNet50
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)

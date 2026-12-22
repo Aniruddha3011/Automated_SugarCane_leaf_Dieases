@@ -1,0 +1,2757 @@
+{
+  "summary": {
+    "dataset_path": "D:\\btech major project\\dataset\\raw",
+    "total_files_scanned": 2521,
+    "valid_images": 2521,
+    "corrupted_images_count": 0,
+    "unsupported_files_count": 0,
+    "exact_duplicate_groups": 184,
+    "near_duplicate_groups": 192,
+    "balance_status": "Balanced",
+    "classes_found": [
+      "healthy",
+      "mosaic",
+      "red_rot",
+      "rust",
+      "yellow"
+    ],
+    "missing_classes": []
+  },
+  "class_distribution": {
+    "healthy": {
+      "display_name": "Healthy",
+      "count": 522,
+      "percentage": 20.71,
+      "ratio_to_majority": 1.0
+    },
+    "mosaic": {
+      "display_name": "Mosaic",
+      "count": 462,
+      "percentage": 18.33,
+      "ratio_to_majority": 0.885
+    },
+    "red_rot": {
+      "display_name": "Red Rot",
+      "count": 518,
+      "percentage": 20.55,
+      "ratio_to_majority": 0.992
+    },
+    "rust": {
+      "display_name": "Rust",
+      "count": 514,
+      "percentage": 20.39,
+      "ratio_to_majority": 0.985
+    },
+    "yellow": {
+      "display_name": "Yellow Disease",
+      "count": 505,
+      "percentage": 20.03,
+      "ratio_to_majority": 0.967
+    }
+  },
+  "dimension_statistics": {
+    "min_width": 240,
+    "max_width": 1600,
+    "mean_width": 685.1,
+    "min_height": 292,
+    "max_height": 1600,
+    "mean_height": 998.5,
+    "mean_aspect_ratio": 0.782,
+    "min_size_kb": 8.06,
+    "max_size_kb": 226.95,
+    "mean_size_kb": 64.9
+  },
+  "corrupted_files": [],
+  "unsupported_files": [],
+  "exact_duplicates": [
+    {
+      "hash": "cc21f7d7608489d3f9468bd93a1f724d",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (137).jpeg",
+        "dataset\\raw\\healthy\\healthy (216).jpeg"
+      ]
+    },
+    {
+      "hash": "3fcd3235335499b133d34f7e3cd6e9f4",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (158).jpeg",
+        "dataset\\raw\\healthy\\healthy (189).jpeg",
+        "dataset\\raw\\healthy\\healthy (203).jpeg",
+        "dataset\\raw\\healthy\\healthy (215).jpeg"
+      ]
+    },
+    {
+      "hash": "53b1058a1fcad8dca4b8c0b611c50456",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (169).jpeg",
+        "dataset\\raw\\healthy\\healthy (214).jpeg"
+      ]
+    },
+    {
+      "hash": "f36b83c95072632ab092a3bfe72fcaa6",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (17).jpeg",
+        "dataset\\raw\\healthy\\healthy (31).jpeg"
+      ]
+    },
+    {
+      "hash": "36d85c2babac3c6a642e8e460ab6f114",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (188).jpeg",
+        "dataset\\raw\\healthy\\healthy (198).jpeg",
+        "dataset\\raw\\healthy\\healthy (210).jpeg"
+      ]
+    },
+    {
+      "hash": "f4f6a564b387812450ee7934b766d13c",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (190).jpeg",
+        "dataset\\raw\\healthy\\healthy (202).jpeg",
+        "dataset\\raw\\healthy\\healthy (213).jpeg"
+      ]
+    },
+    {
+      "hash": "cebac06ce70258736553541534d7b762",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (191).jpeg",
+        "dataset\\raw\\healthy\\healthy (201).jpeg",
+        "dataset\\raw\\healthy\\healthy (212).jpeg"
+      ]
+    },
+    {
+      "hash": "5db829ed22943a67d1bf4f42621b331a",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (192).jpeg",
+        "dataset\\raw\\healthy\\healthy (204).jpeg"
+      ]
+    },
+    {
+      "hash": "2dd08977fed0541c51db2ec42fdcf36f",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (193).jpeg",
+        "dataset\\raw\\healthy\\healthy (205).jpeg"
+      ]
+    },
+    {
+      "hash": "b420ff34403fc43c207b975b7e1a53ca",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (194).jpeg",
+        "dataset\\raw\\healthy\\healthy (206).jpeg"
+      ]
+    },
+    {
+      "hash": "4952907935e91f1824399d276be78838",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (195).jpeg",
+        "dataset\\raw\\healthy\\healthy (209).jpeg"
+      ]
+    },
+    {
+      "hash": "fb591a70ed2e8cc40af369275caa712d",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (196).jpeg",
+        "dataset\\raw\\healthy\\healthy (207).jpeg"
+      ]
+    },
+    {
+      "hash": "f9ca96712e81fdbc02e46f8083a7df73",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (197).jpeg",
+        "dataset\\raw\\healthy\\healthy (208).jpeg"
+      ]
+    },
+    {
+      "hash": "082378c017169a49e55b90d3b18a7f6a",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (199).jpeg",
+        "dataset\\raw\\healthy\\healthy (211).jpeg"
+      ]
+    },
+    {
+      "hash": "ade3838a15c67449c073a8703351ac00",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (224).jpeg",
+        "dataset\\raw\\healthy\\healthy (396).jpeg"
+      ]
+    },
+    {
+      "hash": "3196a31533a10502cb96b041c6d3e7ed",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (225).jpeg",
+        "dataset\\raw\\healthy\\healthy (400).jpeg"
+      ]
+    },
+    {
+      "hash": "752d631e01a0bc25ba274fa5046ce6a4",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (226).jpeg",
+        "dataset\\raw\\healthy\\healthy (399).jpeg"
+      ]
+    },
+    {
+      "hash": "e29ba8881efe360d009b0ee3831a0624",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (227).jpeg",
+        "dataset\\raw\\healthy\\healthy (398).jpeg"
+      ]
+    },
+    {
+      "hash": "8b8eca718a635d1e3110ffc6d580ce29",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (229).jpeg",
+        "dataset\\raw\\healthy\\healthy (393).jpeg",
+        "dataset\\raw\\healthy\\healthy (397).jpeg"
+      ]
+    },
+    {
+      "hash": "3b56330777684c3616a24c7c96e0bd0f",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (230).jpeg",
+        "dataset\\raw\\healthy\\healthy (395).jpeg"
+      ]
+    },
+    {
+      "hash": "d72a31aa6b1857d5d1e46187e7ab8f0a",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (253).jpeg",
+        "dataset\\raw\\healthy\\healthy (255).jpeg"
+      ]
+    },
+    {
+      "hash": "afe2acba61f6359355e6dc5297662d09",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (254).jpeg",
+        "dataset\\raw\\healthy\\healthy (256).jpeg",
+        "dataset\\raw\\healthy\\healthy (415).jpeg"
+      ]
+    },
+    {
+      "hash": "b4e0d0487ed4b7b778ce72d3e22ea840",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (265).jpeg",
+        "dataset\\raw\\healthy\\healthy (414).jpeg"
+      ]
+    },
+    {
+      "hash": "127b065908ceac689d8b7e6bf63173f6",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (402).jpeg",
+        "dataset\\raw\\healthy\\healthy (506).jpeg"
+      ]
+    },
+    {
+      "hash": "e86c3d266858ab8dec3cecac9741b6d1",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (404).jpeg",
+        "dataset\\raw\\healthy\\healthy (482).jpeg"
+      ]
+    },
+    {
+      "hash": "715aedd844e720065cf63da5d622a74f",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (406).jpeg",
+        "dataset\\raw\\healthy\\healthy (481).jpeg"
+      ]
+    },
+    {
+      "hash": "df6cfd8039a0e4bfdd9bf9c78f737056",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (407).jpeg",
+        "dataset\\raw\\healthy\\healthy (483).jpeg"
+      ]
+    },
+    {
+      "hash": "9b8bccf88b4c1a5f97343346048f1236",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (408).jpeg",
+        "dataset\\raw\\healthy\\healthy (459).jpeg"
+      ]
+    },
+    {
+      "hash": "4bf1f8dd015cd560f3945dd86e7dc2c7",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (410).jpeg",
+        "dataset\\raw\\healthy\\healthy (467).jpeg"
+      ]
+    },
+    {
+      "hash": "45a337c24d55cf8068901f2757acb6b7",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (411).jpeg",
+        "dataset\\raw\\healthy\\healthy (421).jpeg"
+      ]
+    },
+    {
+      "hash": "59f63e5efe64202739d9e364b8bb73bb",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (484).jpeg",
+        "dataset\\raw\\healthy\\healthy (511).jpeg"
+      ]
+    },
+    {
+      "hash": "035464167872a714a8c651f5c8250a15",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (485).jpeg",
+        "dataset\\raw\\healthy\\healthy (510).jpeg"
+      ]
+    },
+    {
+      "hash": "36b84c0669fc85380222a275a1816477",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (486).jpeg",
+        "dataset\\raw\\healthy\\healthy (493).jpeg"
+      ]
+    },
+    {
+      "hash": "bc58fcb728014fb504e578711dd1ba3e",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (487).jpeg",
+        "dataset\\raw\\healthy\\healthy (512).jpeg"
+      ]
+    },
+    {
+      "hash": "7550cc2980c12c8e36e9f2a24056df50",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (488).jpeg",
+        "dataset\\raw\\healthy\\healthy (513).jpeg"
+      ]
+    },
+    {
+      "hash": "ee877ea30127fe10316f30f193dad89f",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (489).jpeg",
+        "dataset\\raw\\healthy\\healthy (494).jpeg"
+      ]
+    },
+    {
+      "hash": "71c88fe10f33dc78913537ff5575d6ff",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (490).jpeg",
+        "dataset\\raw\\healthy\\healthy (515).jpeg"
+      ]
+    },
+    {
+      "hash": "a02a760ceee94a5a67e08934fb43094f",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (491).jpeg",
+        "dataset\\raw\\healthy\\healthy (508).jpeg"
+      ]
+    },
+    {
+      "hash": "403208de6bce4f8922b63302ffb13e1b",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (492).jpeg",
+        "dataset\\raw\\healthy\\healthy (514).jpeg"
+      ]
+    },
+    {
+      "hash": "b2bc0f88932f0fde014870ac7bf9e7d1",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (165).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (235).jpeg"
+      ]
+    },
+    {
+      "hash": "eec48b49af6fc8854322811cbc838f8d",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (166).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (236).jpeg"
+      ]
+    },
+    {
+      "hash": "90a70886f95e6ec84960d138c6d4f3bc",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (167).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (237).jpeg"
+      ]
+    },
+    {
+      "hash": "cef2a88978008ebbe7eb362a28fef64b",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (271).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (360).jpeg"
+      ]
+    },
+    {
+      "hash": "d2fb9798b74ec1cacac906f4bb40138f",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (272).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (359).jpeg"
+      ]
+    },
+    {
+      "hash": "86cc23bc69b6fff329230af413d83b99",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (273).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (361).jpeg"
+      ]
+    },
+    {
+      "hash": "416248a0a580f355e2528a8ecc500939",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (274).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (362).jpeg"
+      ]
+    },
+    {
+      "hash": "5e4c722a4aafc5dd8ac43546e8bf75b2",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (275).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (363).jpeg"
+      ]
+    },
+    {
+      "hash": "5d562a1f07356c6132fb45880f27f41d",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (276).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (365).jpeg"
+      ]
+    },
+    {
+      "hash": "9a05498e4edca04b8b113fd7f6e43020",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (277).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (366).jpeg"
+      ]
+    },
+    {
+      "hash": "3b24ca5d3b080ccee452af4b2649cce7",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (281).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (369).jpeg"
+      ]
+    },
+    {
+      "hash": "8e5a907c4ff2ab18779ecd8aec4ddb05",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (282).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (368).jpeg"
+      ]
+    },
+    {
+      "hash": "c806bdebd4eba98ae504ed22d948f493",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (283).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (371).jpeg"
+      ]
+    },
+    {
+      "hash": "cdb0cf3c077329e070aa9182c1a2dd05",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (284).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (370).jpeg"
+      ]
+    },
+    {
+      "hash": "4582dd96b93f760b850c15b3a2963c5a",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (285).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (372).jpeg"
+      ]
+    },
+    {
+      "hash": "dd142f018f4c1b2f2d7851f275308124",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (286).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (373).jpeg"
+      ]
+    },
+    {
+      "hash": "a8a94829152b62274409f0871d11a762",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (287).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (374).jpeg"
+      ]
+    },
+    {
+      "hash": "5f2673697d9381880bcdef1072bf0b28",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (288).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (375).jpeg"
+      ]
+    },
+    {
+      "hash": "ba50b7d5c55498af4ed5cc815ee52b85",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (289).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (376).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (407).jpeg"
+      ]
+    },
+    {
+      "hash": "f77d4df26470b604463e00855bb0b6d0",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (290).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (377).jpeg"
+      ]
+    },
+    {
+      "hash": "fd35ecc318a6b948aa1c98b5702886d2",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (291).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (378).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (408).jpeg"
+      ]
+    },
+    {
+      "hash": "e850da9449add48aa71efb78260ed0b9",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (292).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (379).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (409).jpeg"
+      ]
+    },
+    {
+      "hash": "c04090606d51534aa9ed05e7481ff901",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (293).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (381).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (411).jpeg"
+      ]
+    },
+    {
+      "hash": "9beff54c70000e496169d519f25bccba",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (294).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (383).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (412).jpeg"
+      ]
+    },
+    {
+      "hash": "1fb82562a3640a4603e9c2a07ed874a1",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (295).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (382).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (413).jpeg"
+      ]
+    },
+    {
+      "hash": "523bc589479a0606507481d6e6eaf781",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (296).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (384).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (415).jpeg"
+      ]
+    },
+    {
+      "hash": "506ee64f6d3cd1816944b54c1d08bf97",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (297).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (414).jpeg"
+      ]
+    },
+    {
+      "hash": "62a7992afae1c5e5363adaeacbee1afd",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (298).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (386).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (390).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (416).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (422).jpeg"
+      ]
+    },
+    {
+      "hash": "102c7bb3222d7d2d093db0372384621e",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (299).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (385).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (389).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (417).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (419).jpeg"
+      ]
+    },
+    {
+      "hash": "5b753ae28b34bb178d299aed7d0c56f2",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (300).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (387).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (391).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (418).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (421).jpeg"
+      ]
+    },
+    {
+      "hash": "530319864d68684ff2f8c9ec00aa179d",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (301).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (388).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (392).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (420).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (423).jpeg"
+      ]
+    },
+    {
+      "hash": "c585302d5b368776f4bbad9aa2d76160",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (314).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (443).jpeg"
+      ]
+    },
+    {
+      "hash": "67cf10da99721655c6b0e78282d2d90f",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (316).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (446).jpeg"
+      ]
+    },
+    {
+      "hash": "6281e41d1fc1659ffaa371b4c716fdd5",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (317).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (447).jpeg"
+      ]
+    },
+    {
+      "hash": "0fb5bbbb78f09d6d65bf0ff3aa90cb1b",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (318).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (448).jpeg"
+      ]
+    },
+    {
+      "hash": "7bfbf969de956b2f7f5cb88a5db30d51",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (330).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (42).jpeg"
+      ]
+    },
+    {
+      "hash": "e89dfe55e633825ba6fdf3661d2c953c",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (331).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (44).jpeg"
+      ]
+    },
+    {
+      "hash": "4d43405e9f7275def80a7b64def76758",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (332).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (43).jpeg"
+      ]
+    },
+    {
+      "hash": "f45b366d034db139360ab98ed49cf955",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (333).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (45).jpeg"
+      ]
+    },
+    {
+      "hash": "b817992bb0e0edb83383f2f98a8df353",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (334).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (46).jpeg"
+      ]
+    },
+    {
+      "hash": "3e27c779b75eeb13fbbf1cad9e1da28a",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (335).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (47).jpeg"
+      ]
+    },
+    {
+      "hash": "10c0018e177a65635373b44579855582",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (336).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (49).jpeg"
+      ]
+    },
+    {
+      "hash": "fe4b8c21b3b3635f505ff6bfe6d25232",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (337).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (48).jpeg"
+      ]
+    },
+    {
+      "hash": "cbe2c0dcf104c21876f4e1e984e65291",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (338).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (52).jpeg"
+      ]
+    },
+    {
+      "hash": "3e9726bb761a8747319667d15c5c427e",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (339).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (51).jpeg"
+      ]
+    },
+    {
+      "hash": "eef3ca89f0682b64faaf5cb2549ebb64",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (340).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (50).jpeg"
+      ]
+    },
+    {
+      "hash": "a8a35f1b4d574f342d02bcd3ecd0cc14",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (341).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (53).jpeg"
+      ]
+    },
+    {
+      "hash": "bb7b75bb0fa8fd7b75c14936d930a1f8",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (342).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (54).jpeg"
+      ]
+    },
+    {
+      "hash": "4cf83b6fead2aedbab0d0af78c20bee9",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (343).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (55).jpeg"
+      ]
+    },
+    {
+      "hash": "88c18ad84a1c8d8939d6c15f3a4d3f92",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (344).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (58).jpeg"
+      ]
+    },
+    {
+      "hash": "c719fa8f4c30c1d551595b669c3b9421",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (345).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (56).jpeg"
+      ]
+    },
+    {
+      "hash": "67045b821ec0b44b3642dfe853fd661b",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (346).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (57).jpeg"
+      ]
+    },
+    {
+      "hash": "7c2449de38b9c2a9e87f22d242d466b3",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (380).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (410).jpeg"
+      ]
+    },
+    {
+      "hash": "b8a3f48c4a64a1b48cda74df83fa4c22",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (393).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (425).jpeg"
+      ]
+    },
+    {
+      "hash": "1ae04c525a35c438100311ae62183e3e",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (394).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (424).jpeg"
+      ]
+    },
+    {
+      "hash": "d19f1f506e2bb37fae1d68c1335c7439",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (395).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (426).jpeg"
+      ]
+    },
+    {
+      "hash": "c5e12632e90c7d9d3c82665abd5b78ac",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (396).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (427).jpeg"
+      ]
+    },
+    {
+      "hash": "490fcf19f1aba6691bd5f0e7175f6c81",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (397).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (428).jpeg"
+      ]
+    },
+    {
+      "hash": "b71702b0d9d93320876f48615b3c619b",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (398).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (429).jpeg"
+      ]
+    },
+    {
+      "hash": "6da4742a57ecec56c752b19d829a8d7c",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (399).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (430).jpeg"
+      ]
+    },
+    {
+      "hash": "e147a8746bbf9c6bc6987383a83c7cf0",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (401).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (432).jpeg"
+      ]
+    },
+    {
+      "hash": "dc1d0f96462331b6be9e988cb7a82ee1",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (402).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (431).jpeg"
+      ]
+    },
+    {
+      "hash": "1403f84458c6501e817a2bd9193f0ff9",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (403).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (433).jpeg"
+      ]
+    },
+    {
+      "hash": "427a2af55e37f3892305fb71b4947732",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (404).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (434).jpeg"
+      ]
+    },
+    {
+      "hash": "07580f2a4645215521bab1dbf4d0e1da",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (405).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (435).jpeg"
+      ]
+    },
+    {
+      "hash": "957e7805eebdb9662c8681cf8cf26ee5",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (406).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (436).jpeg"
+      ]
+    },
+    {
+      "hash": "d647a1356992314908f503e03bed7a9d",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (86).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (88).jpeg"
+      ]
+    },
+    {
+      "hash": "35d941b0a117d785f0ffa809c473e213",
+      "files": [
+        "dataset\\raw\\rust\\rust (1).jpeg",
+        "dataset\\raw\\rust\\rust (64).jpeg"
+      ]
+    },
+    {
+      "hash": "d04bd992bdc8163cd5553e9d0d6cc96a",
+      "files": [
+        "dataset\\raw\\rust\\rust (136).jpeg",
+        "dataset\\raw\\rust\\rust (26).jpeg"
+      ]
+    },
+    {
+      "hash": "2af4f3b62e4e21a0156545d22502c42c",
+      "files": [
+        "dataset\\raw\\rust\\rust (137).jpeg",
+        "dataset\\raw\\rust\\rust (15).jpeg"
+      ]
+    },
+    {
+      "hash": "a1e9dcf2f13eb27a50d1c9fe20be6200",
+      "files": [
+        "dataset\\raw\\rust\\rust (172).jpeg",
+        "dataset\\raw\\rust\\rust (173).jpeg"
+      ]
+    },
+    {
+      "hash": "c9509105865d1c79fcf22356db14e2a9",
+      "files": [
+        "dataset\\raw\\rust\\rust (203).jpeg",
+        "dataset\\raw\\rust\\rust (259).jpeg"
+      ]
+    },
+    {
+      "hash": "e78e3526939700887c2b5bcb22389661",
+      "files": [
+        "dataset\\raw\\rust\\rust (204).jpeg",
+        "dataset\\raw\\rust\\rust (325).jpeg"
+      ]
+    },
+    {
+      "hash": "0c24ea488cd3c744efd39c194e1429e4",
+      "files": [
+        "dataset\\raw\\rust\\rust (205).jpeg",
+        "dataset\\raw\\rust\\rust (260).jpeg"
+      ]
+    },
+    {
+      "hash": "57d35fb344194780cbb1ebfa74ce0347",
+      "files": [
+        "dataset\\raw\\rust\\rust (206).jpeg",
+        "dataset\\raw\\rust\\rust (394).jpeg"
+      ]
+    },
+    {
+      "hash": "4225b8a186cd1e1bd7db22ce4e0aa960",
+      "files": [
+        "dataset\\raw\\rust\\rust (207).jpeg",
+        "dataset\\raw\\rust\\rust (324).jpeg"
+      ]
+    },
+    {
+      "hash": "9edb62ec252d207d1cf497473b1ff0b0",
+      "files": [
+        "dataset\\raw\\rust\\rust (208).jpeg",
+        "dataset\\raw\\rust\\rust (399).jpeg"
+      ]
+    },
+    {
+      "hash": "455c969a9d7cea3e08bf10f75f4bcfce",
+      "files": [
+        "dataset\\raw\\rust\\rust (209).jpeg",
+        "dataset\\raw\\rust\\rust (323).jpeg"
+      ]
+    },
+    {
+      "hash": "84c7a4f923231f6c47b1e2996d1d2630",
+      "files": [
+        "dataset\\raw\\rust\\rust (210).jpeg",
+        "dataset\\raw\\rust\\rust (348).jpeg"
+      ]
+    },
+    {
+      "hash": "934f6ed0483a5dc6ae23fc90f6fb854b",
+      "files": [
+        "dataset\\raw\\rust\\rust (211).jpeg",
+        "dataset\\raw\\rust\\rust (351).jpeg"
+      ]
+    },
+    {
+      "hash": "43ecb5835b379dc533b317d84aa13918",
+      "files": [
+        "dataset\\raw\\rust\\rust (212).jpeg",
+        "dataset\\raw\\rust\\rust (398).jpeg"
+      ]
+    },
+    {
+      "hash": "8c6f6ccf99b50b2313c090e8b31b51db",
+      "files": [
+        "dataset\\raw\\rust\\rust (213).jpeg",
+        "dataset\\raw\\rust\\rust (328).jpeg"
+      ]
+    },
+    {
+      "hash": "8a471b2d569c8c293bc6aaaf901f9e7e",
+      "files": [
+        "dataset\\raw\\rust\\rust (214).jpeg",
+        "dataset\\raw\\rust\\rust (329).jpeg"
+      ]
+    },
+    {
+      "hash": "c284f86040a22eea22e6cd2c7487ed26",
+      "files": [
+        "dataset\\raw\\rust\\rust (215).jpeg",
+        "dataset\\raw\\rust\\rust (314).jpeg"
+      ]
+    },
+    {
+      "hash": "00030a844432679a2dbe18be45755f21",
+      "files": [
+        "dataset\\raw\\rust\\rust (216).jpeg",
+        "dataset\\raw\\rust\\rust (405).jpeg"
+      ]
+    },
+    {
+      "hash": "32099ef4f08a49a40ec34b2d75473009",
+      "files": [
+        "dataset\\raw\\rust\\rust (217).jpeg",
+        "dataset\\raw\\rust\\rust (400).jpeg"
+      ]
+    },
+    {
+      "hash": "63c9c1cdabc1753701be833670854223",
+      "files": [
+        "dataset\\raw\\rust\\rust (218).jpeg",
+        "dataset\\raw\\rust\\rust (331).jpeg"
+      ]
+    },
+    {
+      "hash": "98f00f56beaacab7112ee366181a9853",
+      "files": [
+        "dataset\\raw\\rust\\rust (219).jpeg",
+        "dataset\\raw\\rust\\rust (402).jpeg"
+      ]
+    },
+    {
+      "hash": "991a8d167cd6880508da3e770b06b3e6",
+      "files": [
+        "dataset\\raw\\rust\\rust (220).jpeg",
+        "dataset\\raw\\rust\\rust (363).jpeg"
+      ]
+    },
+    {
+      "hash": "662c099eeca76cad85713963b3813918",
+      "files": [
+        "dataset\\raw\\rust\\rust (221).jpeg",
+        "dataset\\raw\\rust\\rust (401).jpeg"
+      ]
+    },
+    {
+      "hash": "143b9595f44aa9b22b5e081d43744fd3",
+      "files": [
+        "dataset\\raw\\rust\\rust (222).jpeg",
+        "dataset\\raw\\rust\\rust (335).jpeg"
+      ]
+    },
+    {
+      "hash": "c7b02b737719176762c39b3f60572db8",
+      "files": [
+        "dataset\\raw\\rust\\rust (223).jpeg",
+        "dataset\\raw\\rust\\rust (365).jpeg"
+      ]
+    },
+    {
+      "hash": "973c2baaef6410f603aaef461e46a836",
+      "files": [
+        "dataset\\raw\\rust\\rust (224).jpeg",
+        "dataset\\raw\\rust\\rust (362).jpeg"
+      ]
+    },
+    {
+      "hash": "da107d61e6b509059294bafcd5a74225",
+      "files": [
+        "dataset\\raw\\rust\\rust (225).jpeg",
+        "dataset\\raw\\rust\\rust (338).jpeg"
+      ]
+    },
+    {
+      "hash": "8dab1dd252e46076f8b093f9299a2d83",
+      "files": [
+        "dataset\\raw\\rust\\rust (226).jpeg",
+        "dataset\\raw\\rust\\rust (392).jpeg"
+      ]
+    },
+    {
+      "hash": "e074c45e133a7e617e34e7b0ecee064a",
+      "files": [
+        "dataset\\raw\\rust\\rust (227).jpeg",
+        "dataset\\raw\\rust\\rust (367).jpeg"
+      ]
+    },
+    {
+      "hash": "b28b0975420e0e7fa958ba5e3f1514e7",
+      "files": [
+        "dataset\\raw\\rust\\rust (228).jpeg",
+        "dataset\\raw\\rust\\rust (418).jpeg"
+      ]
+    },
+    {
+      "hash": "8b7d66727b7264e53256f95da015edef",
+      "files": [
+        "dataset\\raw\\rust\\rust (229).jpeg",
+        "dataset\\raw\\rust\\rust (368).jpeg"
+      ]
+    },
+    {
+      "hash": "e81b3ebc4f578a554bd0385a1a6c5d41",
+      "files": [
+        "dataset\\raw\\rust\\rust (230).jpeg",
+        "dataset\\raw\\rust\\rust (366).jpeg"
+      ]
+    },
+    {
+      "hash": "99fff142933b0d0a28bdbb53c54ef6a4",
+      "files": [
+        "dataset\\raw\\rust\\rust (231).jpeg",
+        "dataset\\raw\\rust\\rust (413).jpeg"
+      ]
+    },
+    {
+      "hash": "627747b7f14bbef5aabc11c4cc5bef1b",
+      "files": [
+        "dataset\\raw\\rust\\rust (232).jpeg",
+        "dataset\\raw\\rust\\rust (393).jpeg"
+      ]
+    },
+    {
+      "hash": "4bc532d7d06b6f9b2982aed4ccbb3815",
+      "files": [
+        "dataset\\raw\\rust\\rust (233).jpeg",
+        "dataset\\raw\\rust\\rust (411).jpeg"
+      ]
+    },
+    {
+      "hash": "3d933714b6290b607872f5909e11895a",
+      "files": [
+        "dataset\\raw\\rust\\rust (234).jpeg",
+        "dataset\\raw\\rust\\rust (315).jpeg"
+      ]
+    },
+    {
+      "hash": "a9dcc60d6d2648f5d1d2c24bba20cc1a",
+      "files": [
+        "dataset\\raw\\rust\\rust (235).jpeg",
+        "dataset\\raw\\rust\\rust (420).jpeg"
+      ]
+    },
+    {
+      "hash": "dc4fd9324fc595758a5b86c7cee4bc1a",
+      "files": [
+        "dataset\\raw\\rust\\rust (236).jpeg",
+        "dataset\\raw\\rust\\rust (406).jpeg"
+      ]
+    },
+    {
+      "hash": "3334be8a9bba4699c5a94f65ade89efb",
+      "files": [
+        "dataset\\raw\\rust\\rust (237).jpeg",
+        "dataset\\raw\\rust\\rust (347).jpeg"
+      ]
+    },
+    {
+      "hash": "598e3afd4835cd48fe467a45670cc214",
+      "files": [
+        "dataset\\raw\\rust\\rust (238).jpeg",
+        "dataset\\raw\\rust\\rust (391).jpeg"
+      ]
+    },
+    {
+      "hash": "21c7790b3c123a1ffce38c331dbddb01",
+      "files": [
+        "dataset\\raw\\rust\\rust (239).jpeg",
+        "dataset\\raw\\rust\\rust (375).jpeg"
+      ]
+    },
+    {
+      "hash": "1bb5e18a47b6841358ed1df8cc2fb9f7",
+      "files": [
+        "dataset\\raw\\rust\\rust (240).jpeg",
+        "dataset\\raw\\rust\\rust (378).jpeg"
+      ]
+    },
+    {
+      "hash": "eacaa89506da35f9f97734ee952e989b",
+      "files": [
+        "dataset\\raw\\rust\\rust (241).jpeg",
+        "dataset\\raw\\rust\\rust (356).jpeg"
+      ]
+    },
+    {
+      "hash": "8785edd922b42795879859ecd27ba0f4",
+      "files": [
+        "dataset\\raw\\rust\\rust (242).jpeg",
+        "dataset\\raw\\rust\\rust (345).jpeg"
+      ]
+    },
+    {
+      "hash": "4d2093398bbfea68c740cc1df41ab686",
+      "files": [
+        "dataset\\raw\\rust\\rust (243).jpeg",
+        "dataset\\raw\\rust\\rust (384).jpeg"
+      ]
+    },
+    {
+      "hash": "d02d2ea5241939011365fa73dab43201",
+      "files": [
+        "dataset\\raw\\rust\\rust (244).jpeg",
+        "dataset\\raw\\rust\\rust (417).jpeg"
+      ]
+    },
+    {
+      "hash": "954ea77997617971f5541e97649c209d",
+      "files": [
+        "dataset\\raw\\rust\\rust (245).jpeg",
+        "dataset\\raw\\rust\\rust (352).jpeg"
+      ]
+    },
+    {
+      "hash": "3aee03fe92ee4809cb71f9f314440b3e",
+      "files": [
+        "dataset\\raw\\rust\\rust (246).jpeg",
+        "dataset\\raw\\rust\\rust (383).jpeg"
+      ]
+    },
+    {
+      "hash": "a93eb25e443813a12c91153f2e8d715d",
+      "files": [
+        "dataset\\raw\\rust\\rust (247).jpeg",
+        "dataset\\raw\\rust\\rust (354).jpeg"
+      ]
+    },
+    {
+      "hash": "de4eaa0a185ef4b969c3f8ef246c808b",
+      "files": [
+        "dataset\\raw\\rust\\rust (248).jpeg",
+        "dataset\\raw\\rust\\rust (409).jpeg"
+      ]
+    },
+    {
+      "hash": "25bb555009b10936a0c38c52dd8d1fcd",
+      "files": [
+        "dataset\\raw\\rust\\rust (249).jpeg",
+        "dataset\\raw\\rust\\rust (361).jpeg"
+      ]
+    },
+    {
+      "hash": "59ce279f8e77663ddcebc71f0787fb80",
+      "files": [
+        "dataset\\raw\\rust\\rust (250).jpeg",
+        "dataset\\raw\\rust\\rust (377).jpeg"
+      ]
+    },
+    {
+      "hash": "07957a6d7cb3a789903a715e77c9e400",
+      "files": [
+        "dataset\\raw\\rust\\rust (251).jpeg",
+        "dataset\\raw\\rust\\rust (318).jpeg"
+      ]
+    },
+    {
+      "hash": "cb11521eac1b5b032094d82d4f2a7616",
+      "files": [
+        "dataset\\raw\\rust\\rust (252).jpeg",
+        "dataset\\raw\\rust\\rust (390).jpeg"
+      ]
+    },
+    {
+      "hash": "3fce5515632ea32307fbf157dcf51ea9",
+      "files": [
+        "dataset\\raw\\rust\\rust (253).jpeg",
+        "dataset\\raw\\rust\\rust (412).jpeg"
+      ]
+    },
+    {
+      "hash": "c40e778272faa4916fc7d1d52b1e26cf",
+      "files": [
+        "dataset\\raw\\rust\\rust (254).jpeg",
+        "dataset\\raw\\rust\\rust (374).jpeg"
+      ]
+    },
+    {
+      "hash": "3f0b008e111de952e14e0c61c8fe3b72",
+      "files": [
+        "dataset\\raw\\rust\\rust (255).jpeg",
+        "dataset\\raw\\rust\\rust (396).jpeg"
+      ]
+    },
+    {
+      "hash": "a942b3e318ed7b7fe8dd4b694b2525cf",
+      "files": [
+        "dataset\\raw\\rust\\rust (256).jpeg",
+        "dataset\\raw\\rust\\rust (397).jpeg"
+      ]
+    },
+    {
+      "hash": "3c104a710f3b4c602950db7153519a73",
+      "files": [
+        "dataset\\raw\\rust\\rust (257).jpeg",
+        "dataset\\raw\\rust\\rust (404).jpeg"
+      ]
+    },
+    {
+      "hash": "6051a454edf4efcee0f3a08950c335d8",
+      "files": [
+        "dataset\\raw\\rust\\rust (258).jpeg",
+        "dataset\\raw\\rust\\rust (408).jpeg"
+      ]
+    },
+    {
+      "hash": "b6fd690292a316784af463bd0f5de10e",
+      "files": [
+        "dataset\\raw\\rust\\rust (263).jpeg",
+        "dataset\\raw\\rust\\rust (513).jpeg"
+      ]
+    },
+    {
+      "hash": "41037b84a408667dd1b6d48fceacf5a2",
+      "files": [
+        "dataset\\raw\\rust\\rust (267).jpeg",
+        "dataset\\raw\\rust\\rust (514).jpeg"
+      ]
+    },
+    {
+      "hash": "311e40499db5212d74781ec93b9266e3",
+      "files": [
+        "dataset\\raw\\rust\\rust (3).jpeg",
+        "dataset\\raw\\rust\\rust (61).jpeg"
+      ]
+    },
+    {
+      "hash": "9e7d47f7f83d70eb3f5e579b6e9b2b41",
+      "files": [
+        "dataset\\raw\\rust\\rust (35).jpeg",
+        "dataset\\raw\\rust\\rust (69).jpeg"
+      ]
+    },
+    {
+      "hash": "fede13b38cf31c63e2879b031bd46091",
+      "files": [
+        "dataset\\raw\\rust\\rust (37).jpeg",
+        "dataset\\raw\\rust\\rust (66).jpeg"
+      ]
+    },
+    {
+      "hash": "95170d64f61a7bf46a2f72414101078c",
+      "files": [
+        "dataset\\raw\\rust\\rust (38).jpeg",
+        "dataset\\raw\\rust\\rust (67).jpeg"
+      ]
+    },
+    {
+      "hash": "19f3515f6e190e07c92a96dcffed0bdd",
+      "files": [
+        "dataset\\raw\\rust\\rust (4).jpeg",
+        "dataset\\raw\\rust\\rust (60).jpeg"
+      ]
+    },
+    {
+      "hash": "eb5034f3b135b508f582aed03709a751",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (1).jpeg",
+        "dataset\\raw\\yellow\\yellow (7).jpeg"
+      ]
+    },
+    {
+      "hash": "0fb979ea6a3258ee2a8c3786b75df7fc",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (12).jpeg",
+        "dataset\\raw\\yellow\\yellow (2).jpeg"
+      ]
+    },
+    {
+      "hash": "ff0c2d5011a548d4328d6549cf917a04",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (147).jpeg",
+        "dataset\\raw\\yellow\\yellow (225).jpeg"
+      ]
+    },
+    {
+      "hash": "54e5cdfd67517f24da66b88bcb9f0fec",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (148).jpeg",
+        "dataset\\raw\\yellow\\yellow (218).jpeg"
+      ]
+    },
+    {
+      "hash": "6e864008123d303b659fad65bc150094",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (149).jpeg",
+        "dataset\\raw\\yellow\\yellow (163).jpeg"
+      ]
+    },
+    {
+      "hash": "b523328b6824687fe57709e98367055d",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (358).jpeg",
+        "dataset\\raw\\yellow\\yellow (366).jpeg"
+      ]
+    },
+    {
+      "hash": "af496567b352932d9770b56773b3c210",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (465).jpeg",
+        "dataset\\raw\\yellow\\yellow (471).jpeg"
+      ]
+    },
+    {
+      "hash": "f8954994096ba636a6ef3d8d0784a33f",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (466).jpeg",
+        "dataset\\raw\\yellow\\yellow (472).jpeg"
+      ]
+    },
+    {
+      "hash": "e2c7ce0187019d02cca33daf8d316c44",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (467).jpeg",
+        "dataset\\raw\\yellow\\yellow (491).jpeg"
+      ]
+    },
+    {
+      "hash": "0778aaa080a411fab4d423084754c153",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (468).jpeg",
+        "dataset\\raw\\yellow\\yellow (490).jpeg"
+      ]
+    },
+    {
+      "hash": "1f77a25a1d874e0537666cd4d1a1b2fa",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (470).jpeg",
+        "dataset\\raw\\yellow\\yellow (492).jpeg"
+      ]
+    }
+  ],
+  "near_duplicates": [
+    {
+      "phash": "aaa6edf900a72f03",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (137).jpeg",
+        "dataset\\raw\\healthy\\healthy (216).jpeg"
+      ]
+    },
+    {
+      "phash": "95b1ca6895b59b4a",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (158).jpeg",
+        "dataset\\raw\\healthy\\healthy (189).jpeg",
+        "dataset\\raw\\healthy\\healthy (203).jpeg",
+        "dataset\\raw\\healthy\\healthy (215).jpeg"
+      ]
+    },
+    {
+      "phash": "e68e09adf80315bd",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (169).jpeg",
+        "dataset\\raw\\healthy\\healthy (214).jpeg"
+      ]
+    },
+    {
+      "phash": "8dd5ff0380f8d40b",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (17).jpeg",
+        "dataset\\raw\\healthy\\healthy (31).jpeg"
+      ]
+    },
+    {
+      "phash": "cd19223bc41d3bd5",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (188).jpeg",
+        "dataset\\raw\\healthy\\healthy (198).jpeg",
+        "dataset\\raw\\healthy\\healthy (210).jpeg"
+      ]
+    },
+    {
+      "phash": "ccd9b3ca90a956a9",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (190).jpeg",
+        "dataset\\raw\\healthy\\healthy (202).jpeg",
+        "dataset\\raw\\healthy\\healthy (213).jpeg"
+      ]
+    },
+    {
+      "phash": "b6b6ad425201bfaa",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (191).jpeg",
+        "dataset\\raw\\healthy\\healthy (201).jpeg",
+        "dataset\\raw\\healthy\\healthy (212).jpeg"
+      ]
+    },
+    {
+      "phash": "ccd1809a778876dd",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (192).jpeg",
+        "dataset\\raw\\healthy\\healthy (204).jpeg"
+      ]
+    },
+    {
+      "phash": "c7721fff0405e9c0",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (193).jpeg",
+        "dataset\\raw\\healthy\\healthy (205).jpeg"
+      ]
+    },
+    {
+      "phash": "c8294d7aacb4d555",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (194).jpeg",
+        "dataset\\raw\\healthy\\healthy (206).jpeg"
+      ]
+    },
+    {
+      "phash": "f0a20e11b17f3fe0",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (195).jpeg",
+        "dataset\\raw\\healthy\\healthy (209).jpeg"
+      ]
+    },
+    {
+      "phash": "efbc200f5f5a2a60",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (196).jpeg",
+        "dataset\\raw\\healthy\\healthy (207).jpeg"
+      ]
+    },
+    {
+      "phash": "8a9a9a9a9ada9e98",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (197).jpeg",
+        "dataset\\raw\\healthy\\healthy (208).jpeg"
+      ]
+    },
+    {
+      "phash": "8a952b87ae3acc5c",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (199).jpeg",
+        "dataset\\raw\\healthy\\healthy (211).jpeg"
+      ]
+    },
+    {
+      "phash": "9ab2acbb055505f5",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (224).jpeg",
+        "dataset\\raw\\healthy\\healthy (396).jpeg"
+      ]
+    },
+    {
+      "phash": "bcecfa000155eaaf",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (225).jpeg",
+        "dataset\\raw\\healthy\\healthy (400).jpeg"
+      ]
+    },
+    {
+      "phash": "cc91371a75fe2a0a",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (226).jpeg",
+        "dataset\\raw\\healthy\\healthy (399).jpeg"
+      ]
+    },
+    {
+      "phash": "ccc26949696b6d4d",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (227).jpeg",
+        "dataset\\raw\\healthy\\healthy (398).jpeg"
+      ]
+    },
+    {
+      "phash": "ce653432327331dd",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (229).jpeg",
+        "dataset\\raw\\healthy\\healthy (393).jpeg",
+        "dataset\\raw\\healthy\\healthy (397).jpeg"
+      ]
+    },
+    {
+      "phash": "ce67363839393d48",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (230).jpeg",
+        "dataset\\raw\\healthy\\healthy (395).jpeg"
+      ]
+    },
+    {
+      "phash": "89830f05a7d75e56",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (253).jpeg",
+        "dataset\\raw\\healthy\\healthy (255).jpeg"
+      ]
+    },
+    {
+      "phash": "8d532281add77aa5",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (254).jpeg",
+        "dataset\\raw\\healthy\\healthy (256).jpeg",
+        "dataset\\raw\\healthy\\healthy (415).jpeg"
+      ]
+    },
+    {
+      "phash": "9d929782757a2965",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (265).jpeg",
+        "dataset\\raw\\healthy\\healthy (414).jpeg"
+      ]
+    },
+    {
+      "phash": "cedcd2a9a50ab645",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (402).jpeg",
+        "dataset\\raw\\healthy\\healthy (503).jpeg",
+        "dataset\\raw\\healthy\\healthy (504).jpeg",
+        "dataset\\raw\\healthy\\healthy (506).jpeg",
+        "dataset\\raw\\healthy\\healthy (507).jpeg"
+      ]
+    },
+    {
+      "phash": "86cbb1544b6aad95",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (404).jpeg",
+        "dataset\\raw\\healthy\\healthy (482).jpeg"
+      ]
+    },
+    {
+      "phash": "ced896ad1705925d",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (406).jpeg",
+        "dataset\\raw\\healthy\\healthy (481).jpeg"
+      ]
+    },
+    {
+      "phash": "c6d454d554ea51ab",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (407).jpeg",
+        "dataset\\raw\\healthy\\healthy (483).jpeg"
+      ]
+    },
+    {
+      "phash": "95835eac5ffd00a8",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (408).jpeg",
+        "dataset\\raw\\healthy\\healthy (459).jpeg"
+      ]
+    },
+    {
+      "phash": "8cd4fd8a54d507aa",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (410).jpeg",
+        "dataset\\raw\\healthy\\healthy (467).jpeg"
+      ]
+    },
+    {
+      "phash": "9eb126fca9844ba5",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (411).jpeg",
+        "dataset\\raw\\healthy\\healthy (421).jpeg"
+      ]
+    },
+    {
+      "phash": "cd98f080af2f5f0a",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (484).jpeg",
+        "dataset\\raw\\healthy\\healthy (511).jpeg"
+      ]
+    },
+    {
+      "phash": "cedbb4ea43552550",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (485).jpeg",
+        "dataset\\raw\\healthy\\healthy (510).jpeg"
+      ]
+    },
+    {
+      "phash": "ed2b4da241d3515b",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (486).jpeg",
+        "dataset\\raw\\healthy\\healthy (493).jpeg"
+      ]
+    },
+    {
+      "phash": "9ab5e54e0812a57f",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (487).jpeg",
+        "dataset\\raw\\healthy\\healthy (512).jpeg"
+      ]
+    },
+    {
+      "phash": "9cb0a15faf0a5d15",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (488).jpeg",
+        "dataset\\raw\\healthy\\healthy (513).jpeg"
+      ]
+    },
+    {
+      "phash": "99b29ce1e2f815a6",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (489).jpeg",
+        "dataset\\raw\\healthy\\healthy (494).jpeg"
+      ]
+    },
+    {
+      "phash": "cdc1ab00f5015f9f",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (490).jpeg",
+        "dataset\\raw\\healthy\\healthy (515).jpeg"
+      ]
+    },
+    {
+      "phash": "cbd2605ef40be90b",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (491).jpeg",
+        "dataset\\raw\\healthy\\healthy (508).jpeg"
+      ]
+    },
+    {
+      "phash": "cafb9e49c05b94a1",
+      "files": [
+        "dataset\\raw\\healthy\\healthy (492).jpeg",
+        "dataset\\raw\\healthy\\healthy (514).jpeg"
+      ]
+    },
+    {
+      "phash": "afcb367ac12651a1",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (165).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (235).jpeg"
+      ]
+    },
+    {
+      "phash": "d0336654ad5abd52",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (166).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (236).jpeg"
+      ]
+    },
+    {
+      "phash": "e5526bd683be620c",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (167).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (237).jpeg"
+      ]
+    },
+    {
+      "phash": "f6d4b69a2310683f",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (271).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (360).jpeg"
+      ]
+    },
+    {
+      "phash": "98b2d6a4abba5d50",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (272).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (359).jpeg"
+      ]
+    },
+    {
+      "phash": "90bdb14fdd830764",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (273).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (361).jpeg"
+      ]
+    },
+    {
+      "phash": "f8e5ede3e2c2e040",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (274).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (362).jpeg"
+      ]
+    },
+    {
+      "phash": "82dad6a4d5c55aa5",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (275).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (363).jpeg"
+      ]
+    },
+    {
+      "phash": "e4c6fc19f08fc0ac",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (276).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (365).jpeg"
+      ]
+    },
+    {
+      "phash": "89b3a2cacaf01c3f",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (277).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (366).jpeg"
+      ]
+    },
+    {
+      "phash": "c688a9b559b749aa",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (281).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (369).jpeg"
+      ]
+    },
+    {
+      "phash": "a58627ca85dad0ed",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (282).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (368).jpeg"
+      ]
+    },
+    {
+      "phash": "a1a36bd8338f5a86",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (283).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (371).jpeg"
+      ]
+    },
+    {
+      "phash": "889bc381f505acbf",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (284).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (370).jpeg"
+      ]
+    },
+    {
+      "phash": "8ccacfdea9010bf8",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (285).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (372).jpeg"
+      ]
+    },
+    {
+      "phash": "bf88b560a5162dd6",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (286).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (373).jpeg"
+      ]
+    },
+    {
+      "phash": "cd46e3b496fe00e4",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (287).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (374).jpeg"
+      ]
+    },
+    {
+      "phash": "9b91b7c6016cfa83",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (288).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (375).jpeg"
+      ]
+    },
+    {
+      "phash": "89ba51d204ef8bf1",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (289).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (376).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (407).jpeg"
+      ]
+    },
+    {
+      "phash": "ccf6f603e20953a9",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (290).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (377).jpeg"
+      ]
+    },
+    {
+      "phash": "df58da1d49b26087",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (291).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (378).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (408).jpeg"
+      ]
+    },
+    {
+      "phash": "82a5ea59b34ab54d",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (292).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (379).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (409).jpeg"
+      ]
+    },
+    {
+      "phash": "f0a5a24eb14e5cd5",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (293).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (381).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (411).jpeg"
+      ]
+    },
+    {
+      "phash": "c886a03ed1fa51fc",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (294).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (383).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (412).jpeg"
+      ]
+    },
+    {
+      "phash": "8cc6e316fb2afa40",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (295).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (382).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (413).jpeg"
+      ]
+    },
+    {
+      "phash": "9ab4a409f0ad7e69",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (296).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (384).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (415).jpeg"
+      ]
+    },
+    {
+      "phash": "cf9cb7964902b64a",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (297).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (414).jpeg"
+      ]
+    },
+    {
+      "phash": "8ab4e04af3c27c3d",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (298).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (386).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (390).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (416).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (422).jpeg"
+      ]
+    },
+    {
+      "phash": "c8c3b4bfa0a82bb6",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (299).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (385).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (389).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (417).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (419).jpeg"
+      ]
+    },
+    {
+      "phash": "cbacbcb1d2ab5092",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (300).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (387).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (391).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (418).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (421).jpeg"
+      ]
+    },
+    {
+      "phash": "92e6e67154a0ac3f",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (301).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (388).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (392).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (420).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (423).jpeg"
+      ]
+    },
+    {
+      "phash": "d9adb5e0bc82d0e8",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (314).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (443).jpeg"
+      ]
+    },
+    {
+      "phash": "dcb9d3eaad02be00",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (316).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (446).jpeg"
+      ]
+    },
+    {
+      "phash": "ced481ab89b70a97",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (317).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (447).jpeg"
+      ]
+    },
+    {
+      "phash": "bc38e84bdb205bb2",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (318).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (448).jpeg"
+      ]
+    },
+    {
+      "phash": "d9b1e490e0f8fe81",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (330).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (42).jpeg"
+      ]
+    },
+    {
+      "phash": "cf98b11f0b16f381",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (331).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (44).jpeg"
+      ]
+    },
+    {
+      "phash": "de99b71e03f441a8",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (332).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (43).jpeg"
+      ]
+    },
+    {
+      "phash": "8eb0f795ef025511",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (333).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (45).jpeg"
+      ]
+    },
+    {
+      "phash": "9c99e1c2d5aa6a55",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (334).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (46).jpeg"
+      ]
+    },
+    {
+      "phash": "8c9181a8d7ad5abe",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (335).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (47).jpeg"
+      ]
+    },
+    {
+      "phash": "8f82c6c4a9ce8d5d",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (336).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (49).jpeg"
+      ]
+    },
+    {
+      "phash": "9893f6edaa55c182",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (337).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (48).jpeg"
+      ]
+    },
+    {
+      "phash": "8dd997a19a05caae",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (338).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (52).jpeg"
+      ]
+    },
+    {
+      "phash": "8de69398b7e99092",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (339).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (51).jpeg"
+      ]
+    },
+    {
+      "phash": "98e1e0e0fa85bc1f",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (340).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (50).jpeg"
+      ]
+    },
+    {
+      "phash": "f6b0b62cbb40ec07",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (341).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (53).jpeg"
+      ]
+    },
+    {
+      "phash": "cca6c1fa9ce91e81",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (342).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (54).jpeg"
+      ]
+    },
+    {
+      "phash": "cdcec3a3146ba456",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (343).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (55).jpeg"
+      ]
+    },
+    {
+      "phash": "97b6e4c4889d29b5",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (344).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (58).jpeg"
+      ]
+    },
+    {
+      "phash": "8db8b7814dd8f245",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (345).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (56).jpeg"
+      ]
+    },
+    {
+      "phash": "90b7a6a8e3c327c6",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (346).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (57).jpeg"
+      ]
+    },
+    {
+      "phash": "d3a5e509a38aad5a",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (380).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (410).jpeg"
+      ]
+    },
+    {
+      "phash": "d9ed83c0a8551cbe",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (393).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (425).jpeg"
+      ]
+    },
+    {
+      "phash": "80b3e6ac4bdfa542",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (394).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (424).jpeg"
+      ]
+    },
+    {
+      "phash": "c8fbabeaaa81d640",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (395).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (426).jpeg"
+      ]
+    },
+    {
+      "phash": "a4a4cca9f3165fc2",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (396).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (427).jpeg"
+      ]
+    },
+    {
+      "phash": "8fb7e6c4a957a0c0",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (397).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (428).jpeg"
+      ]
+    },
+    {
+      "phash": "cb9af0c6ac523c2b",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (398).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (429).jpeg"
+      ]
+    },
+    {
+      "phash": "d2f3a8c089fd0ad5",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (399).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (430).jpeg"
+      ]
+    },
+    {
+      "phash": "94bee2cf52471c45",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (401).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (432).jpeg"
+      ]
+    },
+    {
+      "phash": "cae6a771aa2294f4",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (402).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (431).jpeg"
+      ]
+    },
+    {
+      "phash": "83bca4ad947b2936",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (403).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (433).jpeg"
+      ]
+    },
+    {
+      "phash": "c99301b2a2fc1fad",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (404).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (434).jpeg"
+      ]
+    },
+    {
+      "phash": "af1a52c7e0fe0f01",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (405).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (435).jpeg"
+      ]
+    },
+    {
+      "phash": "c7e4e8fa3e0f1700",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (406).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (436).jpeg"
+      ]
+    },
+    {
+      "phash": "cccd52d5b5ab40aa",
+      "files": [
+        "dataset\\raw\\mosaic\\mosaic (86).jpeg",
+        "dataset\\raw\\mosaic\\mosaic (88).jpeg"
+      ]
+    },
+    {
+      "phash": "90bfa926c9524e9b",
+      "files": [
+        "dataset\\raw\\red_rot\\redrot (112).jpeg",
+        "dataset\\raw\\red_rot\\redrot (78).jpeg"
+      ]
+    },
+    {
+      "phash": "9cb2e40b3469f5e8",
+      "files": [
+        "dataset\\raw\\red_rot\\redrot (144).jpeg",
+        "dataset\\raw\\red_rot\\redrot (204).jpeg"
+      ]
+    },
+    {
+      "phash": "94d4db8dd4e2ea30",
+      "files": [
+        "dataset\\raw\\red_rot\\redrot (149).jpeg",
+        "dataset\\raw\\red_rot\\redrot (203).jpeg"
+      ]
+    },
+    {
+      "phash": "c19df183ee255585",
+      "files": [
+        "dataset\\raw\\red_rot\\redrot (150).jpeg",
+        "dataset\\raw\\red_rot\\redrot (202).jpeg"
+      ]
+    },
+    {
+      "phash": "cbc482da1dfa9c51",
+      "files": [
+        "dataset\\raw\\red_rot\\redrot (164).jpeg",
+        "dataset\\raw\\red_rot\\redrot (199).jpeg"
+      ]
+    },
+    {
+      "phash": "a6d0e698c77a0e63",
+      "files": [
+        "dataset\\raw\\red_rot\\redrot (171).jpeg",
+        "dataset\\raw\\red_rot\\redrot (194).jpeg"
+      ]
+    },
+    {
+      "phash": "d1b4a5ad9b721073",
+      "files": [
+        "dataset\\raw\\red_rot\\redrot (191).jpeg",
+        "dataset\\raw\\red_rot\\redrot (196).jpeg"
+      ]
+    },
+    {
+      "phash": "8c3cf9aa7aa8e941",
+      "files": [
+        "dataset\\raw\\rust\\rust (1).jpeg",
+        "dataset\\raw\\rust\\rust (64).jpeg"
+      ]
+    },
+    {
+      "phash": "c8f1a52fa5555456",
+      "files": [
+        "dataset\\raw\\rust\\rust (136).jpeg",
+        "dataset\\raw\\rust\\rust (26).jpeg"
+      ]
+    },
+    {
+      "phash": "d1b7e0c39c91b7a0",
+      "files": [
+        "dataset\\raw\\rust\\rust (137).jpeg",
+        "dataset\\raw\\rust\\rust (15).jpeg"
+      ]
+    },
+    {
+      "phash": "e9d2b9584caf17a0",
+      "files": [
+        "dataset\\raw\\rust\\rust (172).jpeg",
+        "dataset\\raw\\rust\\rust (173).jpeg"
+      ]
+    },
+    {
+      "phash": "8c46e630a7b1afc3",
+      "files": [
+        "dataset\\raw\\rust\\rust (203).jpeg",
+        "dataset\\raw\\rust\\rust (259).jpeg"
+      ]
+    },
+    {
+      "phash": "8cc660f0f0b6aeab",
+      "files": [
+        "dataset\\raw\\rust\\rust (204).jpeg",
+        "dataset\\raw\\rust\\rust (325).jpeg"
+      ]
+    },
+    {
+      "phash": "bcb5b538c90b82d3",
+      "files": [
+        "dataset\\raw\\rust\\rust (205).jpeg",
+        "dataset\\raw\\rust\\rust (260).jpeg"
+      ]
+    },
+    {
+      "phash": "f4c12c81c6f67273",
+      "files": [
+        "dataset\\raw\\rust\\rust (206).jpeg",
+        "dataset\\raw\\rust\\rust (394).jpeg"
+      ]
+    },
+    {
+      "phash": "95b529c6e5c7a60a",
+      "files": [
+        "dataset\\raw\\rust\\rust (207).jpeg",
+        "dataset\\raw\\rust\\rust (324).jpeg"
+      ]
+    },
+    {
+      "phash": "cf9d93b851876950",
+      "files": [
+        "dataset\\raw\\rust\\rust (208).jpeg",
+        "dataset\\raw\\rust\\rust (399).jpeg"
+      ]
+    },
+    {
+      "phash": "90b43e6ea6466dac",
+      "files": [
+        "dataset\\raw\\rust\\rust (209).jpeg",
+        "dataset\\raw\\rust\\rust (323).jpeg"
+      ]
+    },
+    {
+      "phash": "b1818fcf8a5a79b0",
+      "files": [
+        "dataset\\raw\\rust\\rust (210).jpeg",
+        "dataset\\raw\\rust\\rust (348).jpeg"
+      ]
+    },
+    {
+      "phash": "8913f5e3a72f2c28",
+      "files": [
+        "dataset\\raw\\rust\\rust (211).jpeg",
+        "dataset\\raw\\rust\\rust (351).jpeg"
+      ]
+    },
+    {
+      "phash": "dbb6a66972e64882",
+      "files": [
+        "dataset\\raw\\rust\\rust (212).jpeg",
+        "dataset\\raw\\rust\\rust (398).jpeg"
+      ]
+    },
+    {
+      "phash": "cf9ec08017fce0f4",
+      "files": [
+        "dataset\\raw\\rust\\rust (213).jpeg",
+        "dataset\\raw\\rust\\rust (328).jpeg"
+      ]
+    },
+    {
+      "phash": "cb9b3b7624492e46",
+      "files": [
+        "dataset\\raw\\rust\\rust (214).jpeg",
+        "dataset\\raw\\rust\\rust (329).jpeg"
+      ]
+    },
+    {
+      "phash": "cc947cb9250b63b5",
+      "files": [
+        "dataset\\raw\\rust\\rust (215).jpeg",
+        "dataset\\raw\\rust\\rust (314).jpeg"
+      ]
+    },
+    {
+      "phash": "8cae4c5f5e0cf851",
+      "files": [
+        "dataset\\raw\\rust\\rust (216).jpeg",
+        "dataset\\raw\\rust\\rust (405).jpeg"
+      ]
+    },
+    {
+      "phash": "f1c0a0e0eef8cc9e",
+      "files": [
+        "dataset\\raw\\rust\\rust (217).jpeg",
+        "dataset\\raw\\rust\\rust (400).jpeg"
+      ]
+    },
+    {
+      "phash": "caefa9abd75084a0",
+      "files": [
+        "dataset\\raw\\rust\\rust (218).jpeg",
+        "dataset\\raw\\rust\\rust (331).jpeg"
+      ]
+    },
+    {
+      "phash": "c197fcdd520903d5",
+      "files": [
+        "dataset\\raw\\rust\\rust (219).jpeg",
+        "dataset\\raw\\rust\\rust (402).jpeg"
+      ]
+    },
+    {
+      "phash": "da92a4bd2ba1b543",
+      "files": [
+        "dataset\\raw\\rust\\rust (220).jpeg",
+        "dataset\\raw\\rust\\rust (363).jpeg"
+      ]
+    },
+    {
+      "phash": "eda169dc983c74c8",
+      "files": [
+        "dataset\\raw\\rust\\rust (221).jpeg",
+        "dataset\\raw\\rust\\rust (401).jpeg"
+      ]
+    },
+    {
+      "phash": "d8b8f207f1e32706",
+      "files": [
+        "dataset\\raw\\rust\\rust (222).jpeg",
+        "dataset\\raw\\rust\\rust (335).jpeg"
+      ]
+    },
+    {
+      "phash": "c39735e50d6e7c01",
+      "files": [
+        "dataset\\raw\\rust\\rust (223).jpeg",
+        "dataset\\raw\\rust\\rust (365).jpeg"
+      ]
+    },
+    {
+      "phash": "cb9eb090f4a908fd",
+      "files": [
+        "dataset\\raw\\rust\\rust (224).jpeg",
+        "dataset\\raw\\rust\\rust (362).jpeg"
+      ]
+    },
+    {
+      "phash": "9a33d5a94a958d1e",
+      "files": [
+        "dataset\\raw\\rust\\rust (225).jpeg",
+        "dataset\\raw\\rust\\rust (338).jpeg"
+      ]
+    },
+    {
+      "phash": "9938f3a5ca95a18e",
+      "files": [
+        "dataset\\raw\\rust\\rust (226).jpeg",
+        "dataset\\raw\\rust\\rust (392).jpeg"
+      ]
+    },
+    {
+      "phash": "943525ed69687965",
+      "files": [
+        "dataset\\raw\\rust\\rust (227).jpeg",
+        "dataset\\raw\\rust\\rust (367).jpeg"
+      ]
+    },
+    {
+      "phash": "8c9ba6245da97969",
+      "files": [
+        "dataset\\raw\\rust\\rust (228).jpeg",
+        "dataset\\raw\\rust\\rust (418).jpeg"
+      ]
+    },
+    {
+      "phash": "cda5af0eaaf8e840",
+      "files": [
+        "dataset\\raw\\rust\\rust (229).jpeg",
+        "dataset\\raw\\rust\\rust (368).jpeg"
+      ]
+    },
+    {
+      "phash": "cf98f04f221762f4",
+      "files": [
+        "dataset\\raw\\rust\\rust (230).jpeg",
+        "dataset\\raw\\rust\\rust (366).jpeg"
+      ]
+    },
+    {
+      "phash": "cfdb971ee0d01489",
+      "files": [
+        "dataset\\raw\\rust\\rust (231).jpeg",
+        "dataset\\raw\\rust\\rust (413).jpeg"
+      ]
+    },
+    {
+      "phash": "c91eb86a53d7a143",
+      "files": [
+        "dataset\\raw\\rust\\rust (232).jpeg",
+        "dataset\\raw\\rust\\rust (393).jpeg"
+      ]
+    },
+    {
+      "phash": "c38437ea5a95bab0",
+      "files": [
+        "dataset\\raw\\rust\\rust (233).jpeg",
+        "dataset\\raw\\rust\\rust (411).jpeg"
+      ]
+    },
+    {
+      "phash": "842d67cf578f284a",
+      "files": [
+        "dataset\\raw\\rust\\rust (234).jpeg",
+        "dataset\\raw\\rust\\rust (315).jpeg"
+      ]
+    },
+    {
+      "phash": "b82668dcb0a56adb",
+      "files": [
+        "dataset\\raw\\rust\\rust (235).jpeg",
+        "dataset\\raw\\rust\\rust (420).jpeg"
+      ]
+    },
+    {
+      "phash": "f8386143c3db3751",
+      "files": [
+        "dataset\\raw\\rust\\rust (236).jpeg",
+        "dataset\\raw\\rust\\rust (406).jpeg"
+      ]
+    },
+    {
+      "phash": "c293b585a55e4baa",
+      "files": [
+        "dataset\\raw\\rust\\rust (237).jpeg",
+        "dataset\\raw\\rust\\rust (347).jpeg"
+      ]
+    },
+    {
+      "phash": "cf6030bdf9bc1454",
+      "files": [
+        "dataset\\raw\\rust\\rust (238).jpeg",
+        "dataset\\raw\\rust\\rust (391).jpeg"
+      ]
+    },
+    {
+      "phash": "8c9d96f060b768b5",
+      "files": [
+        "dataset\\raw\\rust\\rust (239).jpeg",
+        "dataset\\raw\\rust\\rust (375).jpeg"
+      ]
+    },
+    {
+      "phash": "9292961ad9696d6d",
+      "files": [
+        "dataset\\raw\\rust\\rust (240).jpeg",
+        "dataset\\raw\\rust\\rust (378).jpeg"
+      ]
+    },
+    {
+      "phash": "f067359507968ea5",
+      "files": [
+        "dataset\\raw\\rust\\rust (241).jpeg",
+        "dataset\\raw\\rust\\rust (356).jpeg"
+      ]
+    },
+    {
+      "phash": "f3a0e24f1ce36c2a",
+      "files": [
+        "dataset\\raw\\rust\\rust (242).jpeg",
+        "dataset\\raw\\rust\\rust (345).jpeg"
+      ]
+    },
+    {
+      "phash": "dcdbbd9080070fce",
+      "files": [
+        "dataset\\raw\\rust\\rust (243).jpeg",
+        "dataset\\raw\\rust\\rust (384).jpeg"
+      ]
+    },
+    {
+      "phash": "dd366a5295ece8a0",
+      "files": [
+        "dataset\\raw\\rust\\rust (244).jpeg",
+        "dataset\\raw\\rust\\rust (417).jpeg"
+      ]
+    },
+    {
+      "phash": "953a6047fcaf83e0",
+      "files": [
+        "dataset\\raw\\rust\\rust (245).jpeg",
+        "dataset\\raw\\rust\\rust (352).jpeg"
+      ]
+    },
+    {
+      "phash": "e8b7a0f5e1d29740",
+      "files": [
+        "dataset\\raw\\rust\\rust (246).jpeg",
+        "dataset\\raw\\rust\\rust (383).jpeg"
+      ]
+    },
+    {
+      "phash": "9a163f7ae5c2045e",
+      "files": [
+        "dataset\\raw\\rust\\rust (247).jpeg",
+        "dataset\\raw\\rust\\rust (354).jpeg"
+      ]
+    },
+    {
+      "phash": "cf1d6941052bfa56",
+      "files": [
+        "dataset\\raw\\rust\\rust (248).jpeg",
+        "dataset\\raw\\rust\\rust (409).jpeg"
+      ]
+    },
+    {
+      "phash": "cb92ffb28055430f",
+      "files": [
+        "dataset\\raw\\rust\\rust (249).jpeg",
+        "dataset\\raw\\rust\\rust (361).jpeg"
+      ]
+    },
+    {
+      "phash": "de9c2dc81a39237c",
+      "files": [
+        "dataset\\raw\\rust\\rust (250).jpeg",
+        "dataset\\raw\\rust\\rust (377).jpeg"
+      ]
+    },
+    {
+      "phash": "9f1a5bc11bb1f8c0",
+      "files": [
+        "dataset\\raw\\rust\\rust (251).jpeg",
+        "dataset\\raw\\rust\\rust (318).jpeg"
+      ]
+    },
+    {
+      "phash": "cce2393e171cc666",
+      "files": [
+        "dataset\\raw\\rust\\rust (252).jpeg",
+        "dataset\\raw\\rust\\rust (390).jpeg"
+      ]
+    },
+    {
+      "phash": "ca963c90ef3668a5",
+      "files": [
+        "dataset\\raw\\rust\\rust (253).jpeg",
+        "dataset\\raw\\rust\\rust (412).jpeg"
+      ]
+    },
+    {
+      "phash": "ccf8f8902135bec3",
+      "files": [
+        "dataset\\raw\\rust\\rust (254).jpeg",
+        "dataset\\raw\\rust\\rust (374).jpeg"
+      ]
+    },
+    {
+      "phash": "f72c25cc259d3591",
+      "files": [
+        "dataset\\raw\\rust\\rust (255).jpeg",
+        "dataset\\raw\\rust\\rust (396).jpeg"
+      ]
+    },
+    {
+      "phash": "d9fea5b4a2a56a08",
+      "files": [
+        "dataset\\raw\\rust\\rust (256).jpeg",
+        "dataset\\raw\\rust\\rust (397).jpeg"
+      ]
+    },
+    {
+      "phash": "da1690a1a3af07d7",
+      "files": [
+        "dataset\\raw\\rust\\rust (257).jpeg",
+        "dataset\\raw\\rust\\rust (404).jpeg"
+      ]
+    },
+    {
+      "phash": "9b32e58ff061e0c5",
+      "files": [
+        "dataset\\raw\\rust\\rust (258).jpeg",
+        "dataset\\raw\\rust\\rust (408).jpeg"
+      ]
+    },
+    {
+      "phash": "ac9ce1c85b579545",
+      "files": [
+        "dataset\\raw\\rust\\rust (263).jpeg",
+        "dataset\\raw\\rust\\rust (513).jpeg"
+      ]
+    },
+    {
+      "phash": "e96723b1c239dc2a",
+      "files": [
+        "dataset\\raw\\rust\\rust (267).jpeg",
+        "dataset\\raw\\rust\\rust (514).jpeg"
+      ]
+    },
+    {
+      "phash": "8da9c30f0dfef840",
+      "files": [
+        "dataset\\raw\\rust\\rust (3).jpeg",
+        "dataset\\raw\\rust\\rust (61).jpeg"
+      ]
+    },
+    {
+      "phash": "d1baad965f1a1512",
+      "files": [
+        "dataset\\raw\\rust\\rust (35).jpeg",
+        "dataset\\raw\\rust\\rust (69).jpeg"
+      ]
+    },
+    {
+      "phash": "8e68e8adac55175a",
+      "files": [
+        "dataset\\raw\\rust\\rust (37).jpeg",
+        "dataset\\raw\\rust\\rust (66).jpeg"
+      ]
+    },
+    {
+      "phash": "d217eaf1a352a8f0",
+      "files": [
+        "dataset\\raw\\rust\\rust (38).jpeg",
+        "dataset\\raw\\rust\\rust (67).jpeg"
+      ]
+    },
+    {
+      "phash": "97b5296a454be8e8",
+      "files": [
+        "dataset\\raw\\rust\\rust (4).jpeg",
+        "dataset\\raw\\rust\\rust (60).jpeg"
+      ]
+    },
+    {
+      "phash": "ce0cf2f291b0d0f5",
+      "files": [
+        "dataset\\raw\\rust\\rust (63).jpeg",
+        "dataset\\raw\\rust\\rust (8).jpeg"
+      ]
+    },
+    {
+      "phash": "8cce62e9f5561ba0",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (1).jpeg",
+        "dataset\\raw\\yellow\\yellow (7).jpeg"
+      ]
+    },
+    {
+      "phash": "87d847d8655e291e",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (12).jpeg",
+        "dataset\\raw\\yellow\\yellow (2).jpeg"
+      ]
+    },
+    {
+      "phash": "99c80ee7588762be",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (147).jpeg",
+        "dataset\\raw\\yellow\\yellow (225).jpeg"
+      ]
+    },
+    {
+      "phash": "d8ca55aaaa4a5755",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (148).jpeg",
+        "dataset\\raw\\yellow\\yellow (218).jpeg"
+      ]
+    },
+    {
+      "phash": "99cc7fec504a150f",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (149).jpeg",
+        "dataset\\raw\\yellow\\yellow (163).jpeg"
+      ]
+    },
+    {
+      "phash": "dc85a96a0e5a92ee",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (358).jpeg",
+        "dataset\\raw\\yellow\\yellow (366).jpeg"
+      ]
+    },
+    {
+      "phash": "9ced6b842aae2f06",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (465).jpeg",
+        "dataset\\raw\\yellow\\yellow (471).jpeg"
+      ]
+    },
+    {
+      "phash": "d2063f7c58f0f870",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (466).jpeg",
+        "dataset\\raw\\yellow\\yellow (472).jpeg"
+      ]
+    },
+    {
+      "phash": "dbf91e8711cc8495",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (467).jpeg",
+        "dataset\\raw\\yellow\\yellow (491).jpeg"
+      ]
+    },
+    {
+      "phash": "c2e2385eafad13a8",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (468).jpeg",
+        "dataset\\raw\\yellow\\yellow (490).jpeg"
+      ]
+    },
+    {
+      "phash": "c55d2b571d0a55aa",
+      "files": [
+        "dataset\\raw\\yellow\\yellow (470).jpeg",
+        "dataset\\raw\\yellow\\yellow (492).jpeg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+# Dataset & Training Configuration for Sugarcane Leaf Disease Classification
+# Project: Deep Learning Framework for Sugarcane Leaf Disease Classification
+
+project_title: "Deep Learning Framework for Sugarcane Leaf Disease Classification"
+
+classes:
+  - Healthy
+  - Mosaic
+  - Red Rot
+  - Rust
+  - Yellow Disease
+
+class_folders:
+  healthy: 0
+  mosaic: 1
+  red_rot: 2
+  rust: 3
+  yellow: 4
+
+num_classes: 5
+
+dataset:
+  raw_dir: "dataset/raw"
+  train_dir: "dataset/train"
+  val_dir: "dataset/validation"
+  test_dir: "dataset/test"
+  output_dir: "reports/dataset_analysis"
+
+split:
+  train_ratio: 0.70
+  validation_ratio: 0.15
+  test_ratio: 0.15
+  random_seed: 42
+  stratified: true
+
+data_pipeline:
+  image_size: 224
+  batch_size: 32
+  num_workers: 0
+  pin_memory: true
+  random_seed: 42
+
+normalization:
+  mean:
+    - 0.485
+    - 0.456
+    - 0.406
+  std:
+    - 0.229
+    - 0.224
+    - 0.225
+
+augmentation:
+  horizontal_flip_probability: 0.5
+  rotation_degrees: 15
+  brightness: 0.2
+  contrast: 0.2
+  saturation: 0.2
+  hue: 0.05
+  random_resized_crop_scale:
+    - 0.8
+    - 1.0
+
+training:
+  epochs: 30
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  use_class_weights: true
+  dropout: 0.4
+  
+  scheduler:
+    factor: 0.5
+    patience: 3
+    min_lr: 0.000001
+    
+  early_stopping:
+    enabled: true
+    patience: 7
+    min_delta: 0.0001
+
+validation_rules:
+  allowed_extensions: [".jpg", ".jpeg", ".png", ".bmp", ".webp"]
+  min_resolution: [100, 100]
+  target_resolution: [224, 224]
+  check_corrupted: true
+  check_duplicates: true
+  hash_method: "phash"

@@ -1,0 +1,33 @@
+.git
+.github
+.idea
+.jetro
+.env
+.env.*
+!.env.example
+venv
+.venv
+env
+__pycache__
+*.py[cod]
+.pytest_cache
+
+# Training data, reports, and development-only applications are not required
+# by the inference API image.
+dataset
+reports
+experiments
+mobile_application
+node_modules
+dist
+src
+package.json
+package-lock.json
+vite.config.js
+
+# Do not ship test code or unused checkpoints. The production model metadata
+# selects resnet50_best.pth, which is explicitly retained below.
+api/test_*.py
+ml/src/test_*.py
+models/checkpoints/*
+!models/checkpoints/resnet50_best.pth

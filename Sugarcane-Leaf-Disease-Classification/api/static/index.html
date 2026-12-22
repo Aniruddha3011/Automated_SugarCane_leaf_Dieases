@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugarcane Leaf Disease Classification & Diagnosis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Top Navigation -->
+        <header class="app-header">
+            <div class="brand">
+                <div class="brand-icon">🌱</div>
+                <div class="brand-text">
+                    <h1>Sugarcane Leaf Disease AI</h1>
+                    <p>Deep Learning Automated Diagnosis & Explainability Framework</p>
+                </div>
+            </div>
+            <div class="header-badges">
+                <span class="badge status-badge" id="system-status"><span class="dot"></span> Online</span>
+                <span class="badge model-badge" id="active-model-badge">Loading Model...</span>
+            </div>
+        </header>
+
+        <!-- Main Content Grid -->
+        <main class="main-grid">
+            <!-- Left Panel: Upload & Controls -->
+            <section class="card upload-card">
+                <div class="card-header">
+                    <h2><span class="step-num">1</span> Upload Leaf Image</h2>
+                    <p class="subtitle">Upload high-resolution sugarcane leaf specimen</p>
+                </div>
+
+                <div class="drop-zone" id="drop-zone">
+                    <input type="file" id="file-input" accept="image/*" class="file-input">
+                    <div class="drop-zone-content" id="drop-zone-prompt">
+                        <div class="upload-icon">📸</div>
+                        <p class="primary-text">Drag & drop your leaf image here</p>
+                        <p class="secondary-text">or <span class="browse-btn">browse file</span> from computer</p>
+                        <span class="supported-formats">Supported: JPG, PNG, WebP (224×224 auto-scaled)</span>
+                    </div>
+                    <div class="preview-container hidden" id="preview-container">
+                        <img id="image-preview" src="" alt="Leaf Preview">
+                        <button type="button" class="btn-clear" id="btn-clear" title="Remove image">✕</button>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <label class="toggle-container">
+                        <input type="checkbox" id="toggle-gradcam" checked>
+                        <span class="toggle-slider"></span>
+                        <span class="toggle-label">Generate Grad-CAM Visual Explanation</span>
+                    </label>
+                    <button class="btn btn-primary" id="btn-predict" disabled>
+                        <span class="btn-text">Run Disease Diagnosis</span>
+                        <span class="spinner hidden" id="predict-spinner"></span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Right Panel: Results & Diagnosis -->
+            <section class="card results-card" id="results-card">
+                <div class="card-header">
+                    <h2><span class="step-num">2</span> Diagnostic Results</h2>
+                    <p class="subtitle">Neural network classification & confidence breakdown</p>
+                </div>
+
+                <div class="empty-state" id="results-empty">
+                    <div class="empty-icon">🔬</div>
+                    <p>No specimen analyzed yet</p>
+                    <span>Upload a leaf image and click "Run Disease Diagnosis" to view results</span>
+                </div>
+
+                <div class="results-content hidden" id="results-content">
+                    <!-- Primary Diagnosis Banner -->
+                    <div class="diagnosis-banner" id="diagnosis-banner">
+                        <div class="diagnosis-main">
+                            <span class="diagnosis-label">Detected Condition</span>
+                            <h3 class="diagnosis-name" id="diagnosis-name">--</h3>
+                        </div>
+                        <div class="confidence-badge" id="confidence-badge">
+                            <span class="conf-val" id="conf-val">0%</span>
+                            <span class="conf-label">Confidence</span>
+                        </div>
+                    </div>
+
+                    <!-- Probabilities Distribution -->
+                    <div class="prob-section">
+                        <h4>Class Probability Distribution</h4>
+                        <div class="prob-bars" id="prob-bars">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Grad-CAM Visual Explanation -->
+                    <div class="gradcam-section hidden" id="gradcam-section">
+                        <h4>Grad-CAM Saliency Explanation</h4>
+                        <p class="gradcam-desc">Heatmap highlights the specific spatial leaf regions that triggered the disease classification.</p>
+                        <div class="gradcam-comparison">
+                            <div class="cam-box">
+                                <span>Input Specimen</span>
+                                <img id="cam-orig-img" src="" alt="Original Specimen">
+                            </div>
+                            <div class="cam-box">
+                                <span>Grad-CAM Activation Overlay</span>
+                                <img id="cam-overlay-img" src="" alt="Grad-CAM Overlay">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom: Prediction History Table -->
+        <section class="card history-card">
+            <div class="card-header history-header">
+                <div>
+                    <h2><span class="step-num">3</span> Database Prediction History</h2>
+                    <p class="subtitle">Recent telemetry and diagnosis records persisted in PostgreSQL database</p>
+                </div>
+                <button class="btn btn-secondary btn-sm" id="btn-refresh-history">↻ Refresh Records</button>
+            </div>
+
+            <div class="table-responsive">
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>Record ID</th>
+                            <th>Specimen Filename</th>
+                            <th>Diagnosis</th>
+                            <th>Confidence</th>
+                            <th>Model Architecture</th>
+                            <th>Timestamp</th>
+                        </tr>
+                    </thead>
+                    <tbody id="history-table-body">
+                        <tr>
+                            <td colspan="6" class="text-center">Loading history records...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer class="app-footer">
+            <p>Sugarcane Leaf Disease Deep Learning Prototype • B.Tech Major Project • 5-Class Supervised Classification</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

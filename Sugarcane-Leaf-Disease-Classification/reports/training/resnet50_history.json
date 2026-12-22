@@ -1,0 +1,80 @@
+{
+  "model_name": "ResNet50",
+  "total_epochs_run": 7,
+  "best_epoch": 7,
+  "best_stage": 2,
+  "best_val_loss": 0.14534,
+  "best_val_accuracy": 95.97,
+  "final_train_loss": 0.18176,
+  "final_train_accuracy": 94.56,
+  "stage1_epochs": 3,
+  "stage2_epochs": 4,
+  "stage1_duration_seconds": 748.61,
+  "stage2_duration_seconds": 1510.47,
+  "total_training_time_seconds": 2259.62,
+  "history": {
+    "stage": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "epoch": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "train_loss": [
+      1.37928,
+      1.07106,
+      0.93169,
+      0.64136,
+      0.33262,
+      0.23755,
+      0.18176
+    ],
+    "train_accuracy": [
+      49.35,
+      67.59,
+      70.56,
+      78.54,
+      89.12,
+      92.02,
+      94.56
+    ],
+    "val_loss": [
+      1.15302,
+      0.9504,
+      0.80318,
+      0.33488,
+      0.19198,
+      0.16597,
+      0.14534
+    ],
+    "val_accuracy": [
+      66.28,
+      77.81,
+      83.0,
+      91.64,
+      94.24,
+      95.1,
+      95.97
+    ],
+    "learning_rate": [
+      0.001,
+      0.001,
+      0.001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  }
+}
