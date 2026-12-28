@@ -1,3 +1,5 @@
+import 'dart:convert';
+import 'dart:io';
 import 'package:clerk_auth/clerk_auth.dart' as clerk;
 import 'package:clerk_flutter/clerk_flutter.dart';
 import 'package:flutter/foundation.dart';
@@ -51,6 +53,9 @@ class AuthUserProfile {
   }
 
   String get displayName {
+    final custom = _readSavedField('displayName');
+    if (custom != null && custom.isNotEmpty) return custom;
+
     final full = [
       firstName,
       lastName,
@@ -58,9 +63,68 @@ class AuthUserProfile {
     if (full.isNotEmpty) return full;
     if (username != null && username!.trim().isNotEmpty) return username!;
     if (email != null && email!.contains('@')) {
-      return email!.split('@').first;
+      final raw = email!.split('@').first;
+      final cleaned = raw.replaceAll(RegExp(r'[^a-zA-Z]'), ' ').trim();
+      if (cleaned.isNotEmpty) {
+        final firstWord = cleaned.split(RegExp(r'\s+')).first;
+        return '${firstWord[0].toUpperCase()}${firstWord.substring(1).toLowerCase()}';
+      }
+      return raw;
     }
     return 'Grower';
+  }
+
+  /// CaneVision-themed handle shown on the Home header instead of raw email.
+  String get caneHandle {
+    final customHandle = _readSavedField('caneHandle');
+    if (customHandle != null && customHandle.isNotEmpty) {
+      return customHandle.startsWith('@') ? customHandle : '@$customHandle';
+    }
+    if (username != null && username!.trim().isNotEmpty) {
+      return '@${username!.trim().toLowerCase()}';
+    }
+    if (email != null && email!.contains('@')) {
+      final local = email!.split('@').first.toLowerCase();
+      final clean = local.replaceAll(RegExp(r'[^a-z0-9._]'), '');
+      final base = clean.length > 14 ? clean.substring(0, 14) : clean;
+      if (base.isNotEmpty) {
+        return '@$base.cane';
+      }
+    }
+    return '@grower.cane';
+  }
+
+  String? _readSavedField(String key) {
+    try {
+      final file = File(
+        '${Directory.systemTemp.path}/canevision_profile_$id.json',
+      );
+      if (file.existsSync()) {
+        final data = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
+        final val = data[key]?.toString().trim();
+        if (val != null && val.isNotEmpty) return val;
+      }
+    } catch (_) {}
+    return null;
+  }
+
+  static Future<void> saveCustomProfile({
+    required String userId,
+    required String displayName,
+    required String caneHandle,
+  }) async {
+    try {
+      final file = File(
+        '${Directory.systemTemp.path}/canevision_profile_$userId.json',
+      );
+      final normalizedHandle = caneHandle.trim().replaceAll(RegExp(r'\s+'), '');
+      await file.writeAsString(
+        jsonEncode({
+          'displayName': displayName.trim(),
+          'caneHandle': normalizedHandle,
+        }),
+      );
+    } catch (_) {}
   }
 
   String get initials {

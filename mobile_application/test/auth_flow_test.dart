@@ -88,6 +88,8 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Good morning, Ama'), findsOneWidget);
+    expect(find.text('@ama.cane · CaneVision Field'), findsOneWidget);
+    expect(find.text('ama@riverbend.com'), findsNothing);
     expect(find.text('Scan your crop'), findsOneWidget);
   });
 
@@ -122,18 +124,25 @@ void main() {
     await tester.enterText(find.byType(TextField).first, 'farmer@cane.org');
     await tester.ensureVisible(find.text('Continue'));
     await tester.tap(find.text('Continue'));
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 500));
 
-    expect(find.text('Verify your email'), findsOneWidget);
-    expect(find.text('farmer@cane.org'), findsOneWidget);
+    expect(find.text('Enter the 6-digit code'), findsOneWidget);
+    expect(
+      find.textContaining('fa••••@cane.org', findRichText: true),
+      findsOneWidget,
+    );
 
-    // Enter wrong OTP across the 6 boxes
+    // Enter wrong OTP across the 6 hidden boxes
     final otpBoxes = find.byType(TextField);
     expect(otpBoxes, findsNWidgets(6));
     for (int i = 0; i < 6; i++) {
       await tester.enterText(otpBoxes.at(i), '9');
     }
-    await tester.pumpAndSettle();
+    await tester.pump(const Duration(milliseconds: 450));
+    await tester.pump(const Duration(milliseconds: 850));
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(find.text('Wrong code'), findsOneWidget);
     expect(
       find.text(
         'Incorrect verification code. Please check your email and retry.',
@@ -146,7 +155,12 @@ void main() {
     for (int i = 0; i < 6; i++) {
       await tester.enterText(otpBoxes.at(i), validDigits[i]);
     }
-    await tester.pump(const Duration(milliseconds: 800));
+    // Wait for strike + cascade + morph + "You're in" -> Home transition
+    await tester.pump(const Duration(milliseconds: 450));
+    await tester.pump(const Duration(milliseconds: 1050));
+    await tester.pump(const Duration(milliseconds: 250));
+    await tester.pump(const Duration(milliseconds: 600));
+    await tester.pump(const Duration(milliseconds: 1050));
     await tester.pumpAndSettle();
 
     // Authenticated Home Screen

@@ -281,7 +281,39 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                 ],
               ),
-              const SizedBox(height: 20),
+              const SizedBox(height: 14),
+              if (user != null)
+                SizedBox(
+                  width: double.infinity,
+                  height: 46,
+                  child: OutlinedButton.icon(
+                    onPressed: () {
+                      Navigator.pop(ctx);
+                      _showEditProfileDialog(user);
+                    },
+                    icon: const Icon(
+                      Icons.edit_outlined,
+                      color: AppTheme.forestDark,
+                      size: 18,
+                    ),
+                    label: const Text(
+                      'Customize grower name',
+                      style: TextStyle(
+                        fontSize: 14.5,
+                        fontWeight: FontWeight.w600,
+                        color: AppTheme.forestDark,
+                      ),
+                    ),
+                    style: OutlinedButton.styleFrom(
+                      side: const BorderSide(color: AppTheme.borderLight),
+                      backgroundColor: AppTheme.cardWhite,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(23),
+                      ),
+                    ),
+                  ),
+                ),
+              const SizedBox(height: 12),
               SizedBox(
                 width: double.infinity,
                 height: 50,
@@ -317,6 +349,85 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
         );
       },
+    );
+  }
+
+  void _showEditProfileDialog(AuthUserProfile user) {
+    final nameCtrl = TextEditingController(text: user.displayName);
+    final handleCtrl = TextEditingController(
+      text: user.caneHandle.replaceFirst('@', ''),
+    );
+
+    showDialog(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        backgroundColor: AppTheme.canvas,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+        title: const Text(
+          'Grower Identity',
+          style: TextStyle(
+            color: AppTheme.forestDark,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Text(
+              'Choose how your name and CaneVision handle appear on the home screen.',
+              style: TextStyle(fontSize: 12.5, color: AppTheme.textSecondary),
+            ),
+            const SizedBox(height: 14),
+            TextField(
+              controller: nameCtrl,
+              decoration: InputDecoration(
+                labelText: 'Grower name',
+                filled: true,
+                fillColor: Colors.white,
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(12),
+                ),
+              ),
+            ),
+            const SizedBox(height: 12),
+            TextField(
+              controller: handleCtrl,
+              decoration: InputDecoration(
+                labelText: 'CaneVision handle',
+                prefixText: '@',
+                filled: true,
+                fillColor: Colors.white,
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(12),
+                ),
+              ),
+            ),
+          ],
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx),
+            child: const Text('Cancel'),
+          ),
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: AppTheme.forestDark,
+              foregroundColor: Colors.white,
+            ),
+            onPressed: () async {
+              await AuthUserProfile.saveCustomProfile(
+                userId: user.id,
+                displayName: nameCtrl.text,
+                caneHandle: handleCtrl.text,
+              );
+              if (ctx.mounted) Navigator.pop(ctx);
+              if (mounted) setState(() {});
+            },
+            child: const Text('Save'),
+          ),
+        ],
+      ),
     );
   }
 
@@ -359,7 +470,9 @@ class _HomeScreenState extends State<HomeScreen> {
                         ),
                         const SizedBox(height: 2),
                         Text(
-                          user?.email ?? 'Riverbend farm · Asutsuare, Ghana',
+                          user != null
+                              ? '${user.caneHandle} · CaneVision Field'
+                              : 'Riverbend farm · Asutsuare, Ghana',
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(

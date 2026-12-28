@@ -1,12 +1,10 @@
-import 'dart:math' as math;
-
 import 'package:flutter/material.dart';
 
 import '../config/clerk_config.dart';
 import '../services/auth_service.dart';
 import '../state/auth_controller.dart';
 import '../theme/app_theme.dart';
-import '../widgets/otp_code_input.dart';
+import '../widgets/animated_otp/otp_verification_card.dart';
 
 class AuthScreen extends StatefulWidget {
   final AuthController controller;
@@ -18,23 +16,14 @@ class AuthScreen extends StatefulWidget {
   State<AuthScreen> createState() => _AuthScreenState();
 }
 
-class _AuthScreenState extends State<AuthScreen>
-    with SingleTickerProviderStateMixin {
+class _AuthScreenState extends State<AuthScreen> {
   final TextEditingController _emailController = TextEditingController();
-  final GlobalKey<OtpCodeInputState> _otpKey = GlobalKey<OtpCodeInputState>();
-  late final AnimationController _shakeController;
 
-  String _otpCode = '';
   String? _localValidationError;
-  bool _showSuccessCheck = false;
 
   @override
   void initState() {
     super.initState();
-    _shakeController = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 380),
-    );
     if (widget.controller.pendingEmail != null) {
       _emailController.text = widget.controller.pendingEmail!;
     }
@@ -43,7 +32,6 @@ class _AuthScreenState extends State<AuthScreen>
   @override
   void dispose() {
     _emailController.dispose();
-    _shakeController.dispose();
     super.dispose();
   }
 
@@ -67,41 +55,6 @@ class _AuthScreenState extends State<AuthScreen>
     await widget.controller.submitEmail(email);
   }
 
-  Future<void> _verifyOtp([String? submittedCode]) async {
-    final code = (submittedCode ?? _otpCode).trim();
-    if (code.length != 6) {
-      setState(
-        () => _localValidationError = 'Enter all 6 verification digits.',
-      );
-      _triggerShake();
-      return;
-    }
-
-    setState(() => _localValidationError = null);
-    final success = await widget.controller.verifyOtp(code);
-    if (!mounted) return;
-
-    if (success && widget.controller.isSignedIn) {
-      setState(() => _showSuccessCheck = true);
-      await Future.delayed(const Duration(milliseconds: 650));
-      if (mounted) {
-        widget.onAuthenticated?.call();
-      }
-    } else {
-      _triggerShake();
-    }
-  }
-
-  Future<void> _resendCode() async {
-    setState(() => _localValidationError = null);
-    await widget.controller.resendOtp();
-  }
-
-  void _triggerShake() {
-    if (MediaQuery.of(context).disableAnimations) return;
-    _shakeController.forward(from: 0);
-  }
-
   @override
   Widget build(BuildContext context) {
     return AnimatedBuilder(
@@ -111,7 +64,7 @@ class _AuthScreenState extends State<AuthScreen>
         final isOtpStep =
             status == AuthFlowStatus.awaitingOtp ||
             status == AuthFlowStatus.verifyingOtp ||
-            _showSuccessCheck;
+            status == AuthFlowStatus.authenticated;
         final reduceMotion = MediaQuery.of(context).disableAnimations;
 
         return Scaffold(
@@ -177,7 +130,10 @@ class _AuthScreenState extends State<AuthScreen>
                             ],
                           ),
 
-                          const SizedBox(height: 28),
+                          if (isOtpStep)
+                            const Spacer()
+                          else
+                            const SizedBox(height: 28),
 
                           if (!ClerkConfig.isConfigured) _MissingConfigBanner(),
 
@@ -460,312 +416,14 @@ class _AuthScreenState extends State<AuthScreen>
   }
 
   Widget _buildOtpVerificationCard(AuthFlowStatus status) {
-    final isVerifying = status == AuthFlowStatus.verifyingOtp;
-    final error = _localValidationError ?? widget.controller.errorMessage;
-    final info = widget.controller.infoMessage;
     final pendingEmail =
         widget.controller.pendingEmail ?? _emailController.text.trim();
 
-    return Container(
+    return OtpVerificationCard(
       key: const ValueKey('otp-step'),
-      padding: const EdgeInsets.all(20),
-      decoration: BoxDecoration(
-        color: AppTheme.cardWhite,
-        borderRadius: BorderRadius.circular(24),
-        border: Border.all(color: AppTheme.borderLight),
-        boxShadow: [
-          BoxShadow(
-            color: AppTheme.forestDark.withValues(alpha: 0.06),
-            blurRadius: 18,
-            offset: const Offset(0, 8),
-          ),
-        ],
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          // Top row: Back to change email + status badge
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Flexible(
-                child: TextButton.icon(
-                  onPressed: isVerifying || _showSuccessCheck
-                      ? null
-                      : () async {
-                          _otpCode = '';
-                          setState(() => _localValidationError = null);
-                          await widget.controller.changeEmail();
-                        },
-                  style: TextButton.styleFrom(
-                    foregroundColor: AppTheme.forestDark,
-                    padding: EdgeInsets.zero,
-                    tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                  ),
-                  icon: const Icon(Icons.arrow_back_rounded, size: 18),
-                  label: const Text(
-                    'Change email',
-                    overflow: TextOverflow.ellipsis,
-                    style: TextStyle(
-                      fontWeight: FontWeight.w600,
-                      fontSize: 13.5,
-                    ),
-                  ),
-                ),
-              ),
-              const SizedBox(width: 8),
-              Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 10,
-                  vertical: 5,
-                ),
-                decoration: BoxDecoration(
-                  color: AppTheme.mintSurface,
-                  borderRadius: BorderRadius.circular(14),
-                ),
-                child: const Text(
-                  'EMAIL OTP',
-                  style: TextStyle(
-                    fontSize: 10.5,
-                    fontWeight: FontWeight.w700,
-                    letterSpacing: 0.6,
-                    color: AppTheme.forestDark,
-                  ),
-                ),
-              ),
-            ],
-          ),
-
-          const SizedBox(height: 18),
-
-          // Animated Icon / Success Checkmark
-          AnimatedSwitcher(
-            duration: const Duration(milliseconds: 260),
-            child: _showSuccessCheck
-                ? TweenAnimationBuilder<double>(
-                    key: const ValueKey('success-icon'),
-                    tween: Tween(begin: 0.6, end: 1.0),
-                    duration: const Duration(milliseconds: 300),
-                    curve: Curves.elasticOut,
-                    builder: (_, scale, child) =>
-                        Transform.scale(scale: scale, child: child),
-                    child: Container(
-                      width: 56,
-                      height: 56,
-                      decoration: const BoxDecoration(
-                        color: AppTheme.healthyGreen,
-                        shape: BoxShape.circle,
-                      ),
-                      child: const Icon(
-                        Icons.check_rounded,
-                        color: Colors.white,
-                        size: 30,
-                      ),
-                    ),
-                  )
-                : Container(
-                    key: const ValueKey('mail-icon'),
-                    width: 52,
-                    height: 52,
-                    decoration: BoxDecoration(
-                      color: AppTheme.mintSurface,
-                      borderRadius: BorderRadius.circular(16),
-                    ),
-                    child: const Icon(
-                      Icons.mark_email_read_outlined,
-                      color: AppTheme.forestDark,
-                      size: 26,
-                    ),
-                  ),
-          ),
-
-          const SizedBox(height: 16),
-
-          Text(
-            _showSuccessCheck ? 'Email verified!' : 'Verify your email',
-            style: const TextStyle(
-              fontSize: 25,
-              fontWeight: FontWeight.w700,
-              color: AppTheme.forestDark,
-              letterSpacing: -0.4,
-            ),
-          ),
-          const SizedBox(height: 6),
-          const Text(
-            "We've sent a verification code to your email address.",
-            style: TextStyle(
-              fontSize: 14,
-              height: 1.4,
-              color: AppTheme.textSecondary,
-            ),
-          ),
-          const SizedBox(height: 10),
-          Container(
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-            decoration: BoxDecoration(
-              color: AppTheme.mintSubtle,
-              borderRadius: BorderRadius.circular(10),
-            ),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                const Icon(
-                  Icons.alternate_email_rounded,
-                  size: 15,
-                  color: AppTheme.forestDark,
-                ),
-                const SizedBox(width: 6),
-                Flexible(
-                  child: Text(
-                    pendingEmail,
-                    overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(
-                      fontSize: 13.5,
-                      fontWeight: FontWeight.w600,
-                      color: AppTheme.forestDark,
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-
-          const SizedBox(height: 22),
-
-          // Shake-animated 6-digit OTP input
-          AnimatedBuilder(
-            animation: _shakeController,
-            builder: (context, child) {
-              final dx =
-                  math.sin(_shakeController.value * math.pi * 4) *
-                  8 *
-                  (1 - _shakeController.value);
-              return Transform.translate(offset: Offset(dx, 0), child: child);
-            },
-            child: OtpCodeInput(
-              key: _otpKey,
-              enabled: !isVerifying && !_showSuccessCheck,
-              hasError: error != null,
-              onChanged: (val) {
-                _otpCode = val;
-                if (_localValidationError != null) {
-                  setState(() => _localValidationError = null);
-                }
-                widget.controller.clearFeedback();
-              },
-              onCompleted: (val) => _verifyOtp(val),
-            ),
-          ),
-
-          if (error != null) ...[
-            const SizedBox(height: 14),
-            _FeedbackBanner(message: error, isError: true),
-          ] else if (info != null) ...[
-            const SizedBox(height: 14),
-            _FeedbackBanner(message: info, isError: false),
-          ],
-
-          const SizedBox(height: 20),
-
-          // Verify Button
-          SizedBox(
-            width: double.infinity,
-            height: 52,
-            child: ElevatedButton(
-              onPressed: isVerifying || _showSuccessCheck
-                  ? null
-                  : () => _verifyOtp(),
-              style: ElevatedButton.styleFrom(
-                backgroundColor: AppTheme.forestDark,
-                foregroundColor: Colors.white,
-                disabledBackgroundColor: AppTheme.forestDark.withValues(
-                  alpha: 0.65,
-                ),
-                elevation: 0,
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(26),
-                ),
-              ),
-              child: isVerifying
-                  ? const Row(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        SizedBox(
-                          width: 18,
-                          height: 18,
-                          child: CircularProgressIndicator(
-                            strokeWidth: 2.2,
-                            color: AppTheme.limeAccent,
-                          ),
-                        ),
-                        SizedBox(width: 10),
-                        Text(
-                          'Verifying code...',
-                          style: TextStyle(
-                            fontSize: 15,
-                            fontWeight: FontWeight.w600,
-                            color: Colors.white,
-                          ),
-                        ),
-                      ],
-                    )
-                  : const Row(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        Text(
-                          'Verify',
-                          style: TextStyle(
-                            fontSize: 15.5,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
-                        SizedBox(width: 8),
-                        Icon(
-                          Icons.arrow_forward_rounded,
-                          size: 18,
-                          color: AppTheme.limeAccent,
-                        ),
-                      ],
-                    ),
-            ),
-          ),
-
-          const SizedBox(height: 14),
-
-          // Resend Code Action
-          Center(
-            child: widget.controller.isResending
-                ? const Padding(
-                    padding: EdgeInsets.symmetric(vertical: 6),
-                    child: SizedBox(
-                      width: 18,
-                      height: 18,
-                      child: CircularProgressIndicator(
-                        strokeWidth: 2,
-                        color: AppTheme.forestDark,
-                      ),
-                    ),
-                  )
-                : TextButton(
-                    onPressed: widget.controller.canResend && !isVerifying
-                        ? _resendCode
-                        : null,
-                    child: Text(
-                      widget.controller.resendCooldownSeconds > 0
-                          ? 'Resend code in ${widget.controller.resendCooldownSeconds}s'
-                          : "Didn't receive a code? Resend code",
-                      style: TextStyle(
-                        fontSize: 13.5,
-                        fontWeight: FontWeight.w600,
-                        color: widget.controller.canResend
-                            ? AppTheme.forestDark
-                            : AppTheme.textMuted,
-                      ),
-                    ),
-                  ),
-          ),
-        ],
-      ),
+      controller: widget.controller,
+      email: pendingEmail,
+      onVerified: () => widget.onAuthenticated?.call(),
     );
   }
 }

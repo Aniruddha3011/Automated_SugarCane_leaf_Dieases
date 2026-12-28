@@ -61,6 +61,7 @@ class _AuthRootGateState extends State<AuthRootGate> {
   AuthController? _authController;
   ClerkAuthState? _clerkAuthState;
   bool _splashCompleted = false;
+  bool _showingAuthFlow = false;
 
   @override
   void didChangeDependencies() {
@@ -133,13 +134,18 @@ class _AuthRootGateState extends State<AuthRootGate> {
     return AnimatedBuilder(
       animation: controller,
       builder: (context, _) {
-        if (controller.isSignedIn) {
+        if (!controller.isSignedIn) {
+          _showingAuthFlow = true;
+        }
+        if (controller.isSignedIn && !_showingAuthFlow) {
           return MainShell(authController: controller);
         }
         return AuthScreen(
           controller: controller,
           onAuthenticated: () {
-            if (mounted) setState(() {});
+            if (mounted) {
+              setState(() => _showingAuthFlow = false);
+            }
           },
         );
       },
